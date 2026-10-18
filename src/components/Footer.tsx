@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import Image from 'next/image'
+import { contact } from '@/content/site'
 
 /**
  * Shared site footer. Every destination here already existed in the project;
@@ -20,7 +21,7 @@ const columns = [
     links: [
       { label: 'Bookstore', href: '/store' },
       { label: 'Resources', href: '/courses' },
-      { label: 'DexusLab', href: 'https://dexuslab.com', external: true },
+      { label: 'DexusLab', href: contact.dexusLab, external: true },
     ],
   },
   {
