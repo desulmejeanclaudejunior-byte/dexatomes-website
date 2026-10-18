@@ -12,7 +12,7 @@ export const contact = {
   email: 'support@dexuslab.com',
   phone: '(863) 207-8619',
   location: 'Orlando, Florida, USA',
-  dexusLab: 'https://dexuslab.com',
+  dexusLab: 'https://apps.apple.com/us/app/dexus-lab/id6791500073',
 }
 
 /* The three capabilities featured on the homepage. */
