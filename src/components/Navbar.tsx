@@ -12,6 +12,7 @@ const links = [
   { label: 'About Us', href: '/about' },
   { label: 'Services', href: '/services' },
   { label: 'Bookstore', href: '/store' },
+  { label: 'Parts', href: '/parts' },
   { label: 'Portfolio', href: '/services' },
   { label: 'Resources', href: '/courses' },
   { label: 'Contact', href: '/contact' },
