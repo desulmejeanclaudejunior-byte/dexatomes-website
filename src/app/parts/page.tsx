@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 }
 
 // Amazon Associates tag: paste yours here (e.g. "dexatomes-20") and every sale through these links pays a commission.
-const AMAZON_TAG = ''
+const AMAZON_TAG = 'dexatomes20-20'
 const buy = (q: string) =>
   `https://www.amazon.com/s?k=${encodeURIComponent(q)}${AMAZON_TAG ? `&tag=${AMAZON_TAG}` : ''}`
 
