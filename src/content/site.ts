@@ -109,14 +109,20 @@ export const comingSoon = [
 
 /* DexusLab learning tracks shown on /courses. */
 export const tracks = [
-  { title: 'Robotics & Automation', count: '12 courses', img: 'https://images.unsplash.com/photo-1561557944-6e7860d1a7eb?w=900&h=600&fit=crop', tag: 'Popular' },
-  { title: 'Web Development', count: '11 courses', img: 'https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900&h=600&fit=crop', tag: null },
-  { title: 'Cybersecurity', count: '10 courses', img: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=900&h=600&fit=crop', tag: null },
-  { title: 'AI & Machine Learning', count: '9 courses', img: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=900&h=600&fit=crop', tag: 'New' },
-  { title: 'Drones & Aeronautics', count: '8 courses', img: 'https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=900&h=600&fit=crop', tag: null },
-  { title: 'Python Programming', count: '8 courses', img: 'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=900&h=600&fit=crop', tag: null },
-  { title: 'Electronics & PCB', count: '6 courses', img: 'https://images.unsplash.com/photo-1518770660439-4636190af475?w=900&h=600&fit=crop', tag: null },
-  { title: 'Network & IT', count: '7 courses', img: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=900&h=600&fit=crop', tag: null },
+  { title: 'AI & Machine Learning', count: '3D lessons · certificate', img: '/courses/ai-machine-learning.jpg', tag: 'Most popular' },
+  { title: 'Aerospace Engineering', count: '3D lessons · certificate', img: '/courses/aerospace.jpg', tag: 'New' },
+  { title: 'Ethical Hacking', count: '3D lessons · certificate', img: '/courses/ethical-hacking.jpg', tag: 'Popular' },
+  { title: 'Cybersecurity', count: '3D lessons · certificate', img: '/courses/cybersecurity.jpg', tag: null },
+  { title: 'Trading & Quantitative Finance', count: '3D lessons · certificate', img: '/courses/trading.jpg', tag: null },
+  { title: 'Data Science', count: '3D lessons · certificate', img: '/courses/data-science.jpg', tag: null },
+  { title: 'Drone Engineering & Piloting', count: '3D lessons · certificate', img: '/courses/drones.jpg', tag: null },
+  { title: 'Full-Stack Web Development', count: '3D lessons · certificate', img: '/courses/web-dev.jpg', tag: null },
+  { title: 'IT Support & Administration', count: '3D lessons · certificate', img: '/courses/it-essentials.jpg', tag: null },
+  { title: 'Robotics Engineering', count: '3D lessons · certificate', img: '/courses/robotics.jpg', tag: null },
+  { title: 'Mobile App Development', count: '3D lessons · certificate', img: '/courses/mobile-dev.jpg', tag: null },
+  { title: 'Electronics & Circuit Design', count: '3D lessons · certificate', img: '/courses/electronics.jpg', tag: null },
+  { title: 'Embedded Systems Engineering', count: '3D lessons · certificate', img: '/courses/hardware-engineering.jpg', tag: null },
+  { title: 'IoT Engineering', count: '3D lessons · certificate', img: '/courses/iot-esp32.jpg', tag: null },
 ]
 
 /* Options offered by the contact form's Service select. */

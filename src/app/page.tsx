@@ -54,14 +54,17 @@ export default function HomePage() {
 
               <Reveal delay={220}>
                 <p className="text-[var(--muted)] text-[17px] leading-[1.8] mt-10 max-w-[400px]">
-                  Software, robotics, and engineering education.
+                  Software, robotics, and engineering education. Learn AI, aerospace, ethical hacking and more in 3D with the DEXUS Lab app.
                 </p>
               </Reveal>
 
               <Reveal delay={300}>
                 <div className="flex flex-wrap gap-4 mt-12">
-                  <Link href="/services" className="btn btn-solid">
-                    Explore Services <ArrowRight size={14} />
+                  <a href={contact.dexusLab} target="_blank" rel="noopener noreferrer" className="btn btn-solid">
+                    Get the DEXUS Lab app <ArrowRight size={14} />
+                  </a>
+                  <Link href="/services" className="btn btn-ghost">
+                    Explore Services
                   </Link>
                   <Link href="/store" className="btn btn-ghost">
                     <ShoppingCart size={14} /> Visit Bookstore
@@ -174,27 +177,27 @@ export default function HomePage() {
           <div className="grid lg:grid-cols-12 gap-12 items-end">
             <Reveal className="lg:col-span-7">
               <h2 className="display text-[var(--ink)] text-[clamp(2rem,4.6vw,3.6rem)] mb-8">
-                A free multilingual
+                Engineering, taught
                 <br />
-                <span className="text-[var(--blue)]">learning platform</span>
+                <span className="text-[var(--blue)]">in 3D</span>
               </h2>
               <p className="text-[var(--muted)] text-[16px] leading-[1.9] max-w-lg mb-11">
-                Learn by building. DexusLab hosts our course tracks in robotics, web development,
-                cybersecurity, AI, drones and more — open to anyone.
+                14 courses and 1,160 lessons where every hard idea is shown on real hardware you can turn in
+                your hand. Start free, try Premium free for 7 days, and earn a certificate with your name.
               </p>
               <div className="flex flex-wrap gap-4">
                 <a href={contact.dexusLab} target="_blank" rel="noopener noreferrer" className="btn btn-solid">
-                  Open DexusLab <ArrowRight size={14} />
+                  Get the DEXUS Lab app <ArrowRight size={14} />
                 </a>
                 <Link href="/courses" className="btn btn-ghost">
-                  Browse Tracks
+                  See the 14 courses
                 </Link>
               </div>
             </Reveal>
 
             <Reveal delay={120} className="lg:col-span-5">
               <div className="hair-t">
-                {['Robotics & Automation', 'Web Development', 'Cybersecurity', 'AI & Machine Learning'].map(t => (
+                {['AI & Machine Learning', 'Aerospace Engineering', 'Ethical Hacking', 'Cybersecurity', 'Drone Engineering & Piloting'].map(t => (
                   <Link key={t} href="/courses" className="group flex items-center justify-between py-5 hair-b">
                     <span className="text-[var(--ink-2)] text-[15px] group-hover:text-[var(--ink)] transition-colors">
                       {t}

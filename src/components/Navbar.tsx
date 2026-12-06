@@ -13,8 +13,7 @@ const links = [
   { label: 'Services', href: '/services' },
   { label: 'Bookstore', href: '/store' },
   { label: 'Parts', href: '/parts' },
-  { label: 'Portfolio', href: '/services' },
-  { label: 'Resources', href: '/courses' },
+  { label: 'DEXUS Lab', href: '/courses' },
   { label: 'Contact', href: '/contact' },
 ]
 

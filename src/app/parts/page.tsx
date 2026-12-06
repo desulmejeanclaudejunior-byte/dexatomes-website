@@ -2,6 +2,9 @@ import type { Metadata } from 'next'
 import Reveal from '@/components/Reveal'
 import Eyebrow from '@/components/Eyebrow'
 import Backdrop from '@/components/Backdrop'
+import Link from 'next/link'
+import { ArrowRight } from 'lucide-react'
+import { contact } from '@/content/site'
 
 export const metadata: Metadata = {
   title: 'Parts for DEXUS Lab students | DexAtomes',
@@ -136,6 +139,24 @@ export default function PartsPage() {
               </div>
             </Reveal>
           ))}
+          <Reveal delay={300}>
+            <div className="relative rounded-2xl p-8 h-full overflow-hidden border border-[var(--blue)]/40 bg-gradient-to-br from-[var(--blue)]/15 to-transparent flex flex-col justify-between gap-8">
+              <div>
+                <p className="text-[13px] tracking-wide uppercase text-[var(--blue)]">DEXUS Lab app</p>
+                <h2 className="text-[var(--ink)] text-2xl font-semibold mt-2">Learn it first, then build it</h2>
+                <p className="text-[var(--muted)] mt-3 leading-relaxed">
+                  Every part on this page is used in DEXUS Lab lessons, shown on real hardware in interactive 3D.
+                  The first two chapters of every course are free.
+                </p>
+              </div>
+              <div className="flex flex-wrap gap-4">
+                <a href={contact.dexusLab} target="_blank" rel="noopener noreferrer" className="btn btn-solid">
+                  Get the DEXUS Lab app <ArrowRight size={14} />
+                </a>
+                <Link href="/courses" className="btn btn-ghost">See the 14 courses</Link>
+              </div>
+            </div>
+          </Reveal>
         </div>
         <p className="max-w-[1400px] mx-auto px-6 sm:px-10 mt-12 text-[13px] text-[var(--muted)]">
           As an Amazon Associate, DexAtomes earns from qualifying purchases. Prices and availability are set by the sellers. Photos are examples of each type of part; the product you buy may look different.

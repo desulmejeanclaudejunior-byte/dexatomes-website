@@ -21,7 +21,7 @@ const columns = [
     links: [
       { label: 'Bookstore', href: '/store' },
       { label: 'Parts', href: '/parts' },
-      { label: 'Resources', href: '/courses' },
+      { label: 'DEXUS Lab courses', href: '/courses' },
       { label: 'DexusLab', href: contact.dexusLab, external: true },
     ],
   },
