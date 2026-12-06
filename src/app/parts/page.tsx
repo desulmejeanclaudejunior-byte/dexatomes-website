@@ -1,9 +1,9 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
+import { ArrowRight, BookOpen, GraduationCap, ShieldCheck, Wrench } from 'lucide-react'
 import Reveal from '@/components/Reveal'
 import Eyebrow from '@/components/Eyebrow'
 import Backdrop from '@/components/Backdrop'
-import Link from 'next/link'
-import { ArrowRight } from 'lucide-react'
 import { contact } from '@/content/site'
 
 export const metadata: Metadata = {
@@ -11,60 +11,73 @@ export const metadata: Metadata = {
   description: 'The boards, sensors, motors and tools used in the DEXUS Lab courses: Arduino, ESP32, robotics, drones and electronics kits.',
 }
 
-// Amazon Associates tag: paste yours here (e.g. "dexatomes-20") and every sale through these links pays a commission.
+// Amazon Associates tag: every sale through these links pays a commission.
 const AMAZON_TAG = 'dexatomes20-20'
 const buy = (q: string) =>
   `https://www.amazon.com/s?k=${encodeURIComponent(q)}${AMAZON_TAG ? `&tag=${AMAZON_TAG}` : ''}`
 
-const kits: { id: string; course: string; title: string; why: string; items: [string, string, string][] }[] = [
+// DEXUS Lab app colors
+const C = { navy: '#081225', navyMid: '#0F1F3D', navyLight: '#1E3A5F', soft: '#64748B', border: '#E2E8F0', blue: '#2563EB', page: '#F4F6F9' }
+
+type Kit = {
+  id: string; course: string; cover: string; title: string; why: string; kitQ: string
+  book?: { title: string; status: string }
+  items: [name: string, query: string, img: string, chapter: string][]
+}
+
+const kits: Kit[] = [
   {
-    id: 'electronics', course: 'Electronics & Circuit Design', title: 'Electronics starter kit',
-    why: 'Everything to build the circuits from the lessons on a breadboard and measure them.',
+    id: 'electronics', course: 'Electronics & Circuit Design', cover: 'electronics', title: 'Electronics starter kit',
+    why: 'Everything to build the circuits from the lessons on a breadboard and measure them.', kitQ: 'arduino electronics starter kit components',
+    book: { title: 'Arduino Mastery', status: 'Coming 2027' },
     items: [
-      ['Arduino Uno compatible starter kit', 'arduino uno starter kit breadboard', 'uno'],
-      ['Digital multimeter', 'digital multimeter auto ranging', 'dmm'],
-      ['Resistor, capacitor and LED assortment', 'resistor capacitor led assortment kit', 'resistors'],
-      ['Soldering iron station', 'soldering iron station temperature control', 'solder'],
+      ['Arduino Uno compatible starter kit', 'arduino uno starter kit breadboard', 'uno', 'Basic Circuit Theory'],
+      ['Digital multimeter', 'digital multimeter auto ranging', 'dmm', 'Tools & Measurements'],
+      ['Resistor, capacitor and LED assortment', 'resistor capacitor led assortment kit', 'resistors', 'Resistors & Capacitors'],
+      ['Soldering iron station', 'soldering iron station temperature control', 'solder', 'Soldering & Assembly'],
     ],
   },
   {
-    id: 'embedded', course: 'Embedded Systems Engineering', title: 'Embedded systems kit',
-    why: 'A real microcontroller, a debugger and a logic analyzer: the tools used in industry.',
+    id: 'robotics', course: 'Robotics Engineering', cover: 'robotics', title: 'Robotics kit',
+    why: 'Motors, drivers and a chassis to build the robots from the course.', kitQ: 'arduino robot car kit 4wd',
+    book: { title: 'Robotique Moderne', status: 'Available · $9.99' },
     items: [
-      ['STM32 development board', 'stm32 nucleo development board', 'stm32'],
-      ['8-channel USB logic analyzer', 'usb logic analyzer 24mhz 8 channel', 'logic'],
-      ['USB to UART adapter', 'usb to ttl serial adapter cp2102', 'uart'],
-      ['Jumper wire set', 'dupont jumper wires kit', 'jumper'],
+      ['Robot car chassis kit', 'arduino robot car chassis kit 4wd', 'chassis', 'Building a Robot'],
+      ['Servo motors (SG90 / MG996R)', 'mg996r servo motor', 'servo', 'Motors & Motion'],
+      ['Motor driver boards', 'l298n motor driver', 'l298n', 'Programming Motion'],
+      ['Ultrasonic distance sensors', 'hc-sr04 ultrasonic sensor', 'hcsr04', 'Sensors I'],
     ],
   },
   {
-    id: 'iot', course: 'IoT Engineering', title: 'ESP32 IoT kit',
-    why: 'Wi-Fi and Bluetooth boards with the sensors used in the IoT projects.',
+    id: 'iot', course: 'IoT Engineering', cover: 'iot-esp32', title: 'ESP32 IoT kit',
+    why: 'Wi-Fi and Bluetooth boards with the sensors used in the IoT projects.', kitQ: 'esp32 starter kit sensors',
+    book: { title: 'ESP32 In Action', status: 'Coming 2027' },
     items: [
-      ['ESP32 development boards (pack)', 'esp32 devkit v1 development board', 'esp32'],
-      ['Sensor kit (temperature, humidity, motion, light)', 'esp32 sensor kit 37 in 1', 'sensors'],
-      ['0.96 inch OLED displays', '0.96 oled display i2c ssd1306', 'oled'],
-      ['Relay modules', '5v relay module 2 channel', 'relay'],
+      ['ESP32 development boards (pack)', 'esp32 devkit v1 development board', 'esp32', 'Meet the ESP32'],
+      ['Sensor kit (temperature, humidity, motion, light)', 'esp32 sensor kit 37 in 1', 'sensors', 'Sensors for IoT'],
+      ['0.96 inch OLED displays', '0.96 oled display i2c ssd1306', 'oled', 'Home Automation'],
+      ['Relay modules', '5v relay module 2 channel', 'relay', 'Actuators & Outputs'],
     ],
   },
   {
-    id: 'robotics', course: 'Robotics Engineering', title: 'Robotics kit',
-    why: 'Motors, drivers and a chassis to build the robots from the course.',
+    id: 'drones', course: 'Drone Engineering & Piloting', cover: 'drones', title: 'Drone builder parts',
+    why: 'The frame, motors and electronics to build and fly your own quadcopter.', kitQ: 'fpv drone kit diy 5 inch',
+    book: { title: 'Drone Technology', status: 'Coming 2027' },
     items: [
-      ['Robot car chassis kit', 'arduino robot car chassis kit 4wd', 'chassis'],
-      ['Servo motors (SG90 / MG996R)', 'mg996r servo motor', 'servo'],
-      ['Motor driver boards', 'l298n motor driver', 'l298n'],
-      ['Ultrasonic distance sensors', 'hc-sr04 ultrasonic sensor', 'hcsr04'],
+      ['5 inch FPV drone frame', '5 inch fpv drone frame carbon', 'frame', 'Building a Quadcopter'],
+      ['Brushless motors and ESC set', 'fpv brushless motor 2207 esc', 'motor', 'Drone Anatomy'],
+      ['Flight controller stack', 'f7 flight controller stack', 'fc', 'Flight Controllers'],
+      ['LiPo batteries and safe charger', '4s lipo battery charger balance', 'lipo', 'Power Systems'],
     ],
   },
   {
-    id: 'drones', course: 'Drone Engineering & Piloting', title: 'Drone builder parts',
-    why: 'The frame, motors and electronics to build and fly your own quadcopter.',
+    id: 'embedded', course: 'Embedded Systems Engineering', cover: 'hardware-engineering', title: 'Embedded systems kit',
+    why: 'A real microcontroller, a debugger and a logic analyzer: the tools used in industry.', kitQ: 'stm32 nucleo starter kit',
     items: [
-      ['5 inch FPV drone frame', '5 inch fpv drone frame carbon', 'frame'],
-      ['Brushless motors and ESC set', 'fpv brushless motor 2207 esc', 'motor'],
-      ['Flight controller stack', 'f7 flight controller stack', 'fc'],
-      ['LiPo batteries and safe charger', '4s lipo battery charger balance', 'lipo'],
+      ['STM32 development board', 'stm32 nucleo development board', 'stm32', 'Embedded Systems Landscape'],
+      ['8-channel USB logic analyzer', 'usb logic analyzer 24mhz 8 channel', 'logic', 'Debugging Embedded Systems'],
+      ['USB to UART adapter', 'usb to ttl serial adapter cp2102', 'uart', 'Communication Interfaces'],
+      ['Jumper wire set', 'dupont jumper wires kit', 'jumper', 'Prototyping to Production'],
     ],
   },
 ]
@@ -107,70 +120,122 @@ export default function PartsPage() {
             </h1>
           </Reveal>
           <Reveal delay={170}>
-            <p className="text-[var(--muted)] text-[17px] leading-[1.85] mt-8 max-w-xl">
+            <p className="text-[#b4bccb] text-[17px] leading-[1.85] mt-8 max-w-xl">
               The boards, sensors, motors and tools used in the DEXUS Lab courses, grouped by course. Learn it in the app, then build it on your desk.
             </p>
+          </Reveal>
+          <Reveal delay={230}>
+            <div className="flex flex-wrap gap-2.5 mt-10">
+              {kits.map((k) => (
+                <a key={k.id} href={`#${k.id}`} className="text-[13px] text-[#dfe4ee] border border-[var(--hair-2)] rounded-full px-4 py-2 hover:border-[var(--blue)] transition-colors">
+                  {k.title}
+                </a>
+              ))}
+            </div>
           </Reveal>
         </div>
       </section>
 
-      <section className="py-20 lg:py-24 hair-t">
-        <div className="max-w-[1400px] mx-auto px-6 sm:px-10 grid gap-8 md:grid-cols-2">
-          {kits.map((k, i) => (
-            <Reveal key={k.id} delay={60 * i}>
-              <div id={k.id} className="border border-[var(--hair-2)] rounded-2xl p-8 h-full scroll-mt-28">
-                <p className="text-[13px] tracking-wide uppercase text-[var(--blue)]">{k.course}</p>
-                <h2 className="text-[var(--ink)] text-2xl font-semibold mt-2">{k.title}</h2>
-                <p className="text-[var(--muted)] mt-3 leading-relaxed">{k.why}</p>
-                <ul className="mt-6 space-y-3">
-                  {k.items.map(([name, q, img]) => (
-                    <li key={name} className="flex items-center gap-4">
-                      <a href={buy(q)} target="_blank" rel="noopener noreferrer sponsored" className="relative shrink-0 w-20 h-20 rounded-xl overflow-hidden bg-white border border-[var(--hair-2)]">
-                        <img src={`/parts/${img}.jpg`} alt={`${name} (example photo)`} loading="lazy" className="w-full h-full object-cover" />
-                        <span className="absolute bottom-0 inset-x-0 bg-black/55 text-white text-[9px] text-center py-0.5">Example</span>
-                      </a>
-                      <span className="flex-1 text-[var(--ink)]">{name}</span>
-                      <a href={buy(q)} target="_blank" rel="noopener noreferrer sponsored" className="shrink-0 text-sm font-semibold text-white bg-[var(--blue)] rounded-full px-4 py-2">
-                        See prices
-                      </a>
-                    </li>
+      <section className="py-16 lg:py-20" style={{ background: C.page }}>
+        <div className="max-w-[1400px] mx-auto px-6 sm:px-10">
+          <div className="grid gap-4 sm:grid-cols-3 mb-10">
+            {[
+              [GraduationCap, 'Matched to the lessons', 'Each part shows the chapter that uses it'],
+              [Wrench, 'Picked by an engineer', 'Only what you need for the course projects'],
+              [ShieldCheck, 'Sold and shipped by Amazon', 'Fast delivery and easy returns'],
+            ].map(([Icon, t, d]: any) => (
+              <div key={t} className="flex items-center gap-4 bg-white rounded-[18px] border p-5" style={{ borderColor: C.border }}>
+                <span className="w-11 h-11 rounded-[12px] flex items-center justify-center shrink-0" style={{ background: '#EFF6FF' }}><Icon size={19} color={C.blue} /></span>
+                <div>
+                  <p className="text-[15px] font-semibold" style={{ color: C.navy }}>{t}</p>
+                  <p className="text-[13px]" style={{ color: C.soft }}>{d}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <div className="grid gap-6 lg:grid-cols-2">
+            {kits.map((k, i) => (
+              <Reveal key={k.id} delay={60 * (i % 2)}>
+                <div id={k.id} className="bg-white rounded-[20px] border shadow-[0_4px_16px_rgba(14,31,61,0.08)] h-full flex flex-col scroll-mt-28" style={{ borderColor: C.border }}>
+                  <div className="p-6 flex items-center gap-4 border-b" style={{ borderColor: C.border }}>
+                    <img src={`/courses/${k.cover}.jpg`} alt="" className="w-16 h-16 rounded-[14px] object-cover shrink-0" />
+                    <div className="min-w-0">
+                      <p className="text-[11px] font-bold tracking-[0.12em] uppercase" style={{ color: C.blue }}>{k.course}</p>
+                      <h2 className="display text-[26px] leading-tight mt-1" style={{ color: C.navy }}>{k.title}</h2>
+                    </div>
+                  </div>
+                  <p className="px-6 pt-5 text-[14.5px] leading-relaxed" style={{ color: C.soft }}>{k.why}</p>
+                  <ul className="px-3 py-3 flex-1">
+                    {k.items.map(([name, q, img, ch]) => (
+                      <li key={name}>
+                        <a href={buy(q)} target="_blank" rel="noopener noreferrer sponsored" className="group flex items-center gap-4 px-3 py-3 rounded-[14px] hover:bg-[#F8FAFC] transition-colors">
+                          <img src={`/parts/${img}.jpg`} alt={`${name} (example photo)`} loading="lazy" className="w-16 h-16 rounded-[12px] object-cover border shrink-0" style={{ borderColor: C.border }} />
+                          <div className="flex-1 min-w-0">
+                            <p className="text-[15px] font-semibold leading-snug" style={{ color: C.navy }}>{name}</p>
+                            <p className="text-[12.5px] mt-1 inline-flex items-center gap-1.5" style={{ color: C.soft }}>
+                              <GraduationCap size={13} color={C.blue} /> Used in: {ch}
+                            </p>
+                          </div>
+                          <span className="shrink-0 text-[13px] font-semibold text-white rounded-full px-4 py-2 group-hover:brightness-110" style={{ background: C.blue }}>See prices</span>
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                  <div className="p-6 pt-2 flex flex-wrap items-center justify-between gap-4">
+                    <a href={buy(k.kitQ)} target="_blank" rel="noopener noreferrer sponsored" className="inline-flex items-center gap-2 h-11 px-5 rounded-[12px] text-white text-[14px] font-semibold hover:brightness-125" style={{ background: C.navy }}>
+                      <Wrench size={15} /> Get the whole kit
+                    </a>
+                    {k.book && (
+                      <Link href="/store" className="inline-flex items-center gap-2 text-[13px] font-semibold" style={{ color: C.navyLight }}>
+                        <BookOpen size={15} color={C.blue} /> Go deeper: {k.book.title} <span className="font-normal" style={{ color: C.soft }}>· {k.book.status}</span>
+                      </Link>
+                    )}
+                  </div>
+                </div>
+              </Reveal>
+            ))}
+
+            <Reveal delay={60}>
+              <div className="rounded-[20px] p-8 h-full flex flex-col justify-between gap-8 overflow-hidden" style={{ background: `linear-gradient(135deg, ${C.navy} 0%, ${C.navyMid} 100%)` }}>
+                <div>
+                  <p className="text-[11px] font-bold tracking-[0.12em] uppercase text-[#93C5FD]">DEXUS Lab app</p>
+                  <h2 className="display text-white text-[30px] leading-tight mt-2">Learn it first, then build it</h2>
+                  <p className="text-[15px] leading-relaxed mt-3 text-[#B6C3D9]">
+                    Every part on this page is used in DEXUS Lab lessons, shown on real hardware in interactive 3D. The first two chapters of every course are free.
+                  </p>
+                </div>
+                <div className="grid grid-cols-3 gap-3">
+                  {['electronics', 'robotics', 'drones'].map((c) => (
+                    <img key={c} src={`/courses/${c}.jpg`} alt="" className="w-full aspect-[4/3] object-cover rounded-[12px]" />
                   ))}
-                </ul>
+                </div>
+                <div className="flex flex-wrap gap-3">
+                  <a href={contact.dexusLab} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 h-11 px-5 rounded-[12px] text-white text-[14px] font-semibold" style={{ background: C.blue }}>
+                    Get the DEXUS Lab app <ArrowRight size={15} />
+                  </a>
+                  <Link href="/courses" className="inline-flex items-center h-11 px-5 rounded-[12px] text-white text-[14px] font-semibold border border-white/20 hover:border-white/50">
+                    See the 14 courses
+                  </Link>
+                </div>
               </div>
             </Reveal>
-          ))}
-          <Reveal delay={300}>
-            <div className="relative rounded-2xl p-8 h-full overflow-hidden border border-[var(--blue)]/40 bg-gradient-to-br from-[var(--blue)]/15 to-transparent flex flex-col justify-between gap-8">
-              <div>
-                <p className="text-[13px] tracking-wide uppercase text-[var(--blue)]">DEXUS Lab app</p>
-                <h2 className="text-[var(--ink)] text-2xl font-semibold mt-2">Learn it first, then build it</h2>
-                <p className="text-[var(--muted)] mt-3 leading-relaxed">
-                  Every part on this page is used in DEXUS Lab lessons, shown on real hardware in interactive 3D.
-                  The first two chapters of every course are free.
-                </p>
-              </div>
-              <div className="flex flex-wrap gap-4">
-                <a href={contact.dexusLab} target="_blank" rel="noopener noreferrer" className="btn btn-solid">
-                  Get the DEXUS Lab app <ArrowRight size={14} />
-                </a>
-                <Link href="/courses" className="btn btn-ghost">See the 14 courses</Link>
-              </div>
-            </div>
-          </Reveal>
+          </div>
+
+          <p className="mt-12 text-[13px]" style={{ color: C.soft }}>
+            As an Amazon Associate, DexAtomes earns from qualifying purchases. Prices and availability are set by the sellers. Photos are examples of each type of part; the product you buy may look different.
+          </p>
+          <details className="mt-3 text-[12px]" style={{ color: C.soft }}>
+            <summary className="cursor-pointer">Photo credits</summary>
+            <ul className="mt-2 space-y-1">
+              {credits.map((c) => (
+                <li key={c.k}>
+                  <a href={c.page} target="_blank" rel="noopener noreferrer" className="underline">{c.title}</a> by {c.artist}, {c.lic}, via Wikimedia Commons
+                </li>
+              ))}
+            </ul>
+          </details>
         </div>
-        <p className="max-w-[1400px] mx-auto px-6 sm:px-10 mt-12 text-[13px] text-[var(--muted)]">
-          As an Amazon Associate, DexAtomes earns from qualifying purchases. Prices and availability are set by the sellers. Photos are examples of each type of part; the product you buy may look different.
-        </p>
-        <details className="max-w-[1400px] mx-auto px-6 sm:px-10 mt-4 text-[12px] text-[var(--muted)]">
-          <summary className="cursor-pointer">Photo credits</summary>
-          <ul className="mt-2 space-y-1">
-            {credits.map((c) => (
-              <li key={c.k}>
-                <a href={c.page} target="_blank" rel="noopener noreferrer" className="underline">{c.title}</a> by {c.artist}, {c.lic}, via Wikimedia Commons
-              </li>
-            ))}
-          </ul>
-        </details>
       </section>
     </>
   )

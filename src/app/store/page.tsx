@@ -10,6 +10,9 @@ import Eyebrow from '@/components/Eyebrow'
 import Backdrop from '@/components/Backdrop'
 import { contact } from '@/content/site'
 
+// DEXUS Lab app colors
+const C = { navy: '#081225', navyLight: '#1E3A5F', soft: '#64748B', surface: '#F1F5F9', border: '#E2E8F0', blue: '#2563EB', page: '#F4F6F9' }
+
 const books = [
   { title: 'Robotique Moderne', sub: 'Complete Robotics Guide · French', price: '$9.99', tag: 'Available', img: '/representation.png', real: true },
   { title: 'Arduino Mastery', sub: 'Fundamentals & Projects', price: '$19.99', tag: 'Coming 2027', img: '/arduino-cover.png', real: false },
@@ -75,177 +78,136 @@ export default function StorePage() {
           </Reveal>
           <Reveal delay={170}>
             <p className="text-[var(--muted)] text-[17px] leading-[1.85] mt-8 max-w-lg">
-              Ebooks, guides, and resources for engineers and builders.
+              Ebooks and guides written by an engineer, for builders. Pair them with the DEXUS Lab courses and the parts kits.
             </p>
           </Reveal>
         </div>
       </section>
 
       {/* Featured title */}
-      <section className="py-20 lg:py-24 hair-t">
+      <section className="py-16 lg:py-20" style={{ background: C.page }}>
         <div className="max-w-[1400px] mx-auto px-6 sm:px-10">
-          <div className="grid lg:grid-cols-12 gap-12 lg:gap-20 items-start">
-            <Reveal className="lg:col-span-5">
-              <div className="plate raw ticks aspect-[2/3]">
-                <Image
-                  src="/representation.png"
-                  alt="Robotique Moderne — Guide Complet pour Débutants"
-                  fill
-                  sizes="(max-width: 1024px) 100vw, 40vw"
-                  className="object-cover"
-                  priority
-                />
-              </div>
-            </Reveal>
-
-            <Reveal delay={120} className="lg:col-span-7">
-              <div className="flex items-center gap-4 mb-7 flex-wrap">
-                <span className="mono text-[10px] tracking-[0.22em] uppercase text-[var(--blue)] border border-[var(--blue)]/40 px-3 py-1.5">
-                  Available Now · eBook
-                </span>
-                <div className="flex items-center border border-[var(--hair-2)]">
-                  <span className="mono text-[10px] tracking-[0.14em] bg-[var(--blue)] text-[#05070a] px-3 py-1.5">FR</span>
-                  <span
-                    className="mono text-[10px] tracking-[0.14em] text-[var(--faint)] px-3 py-1.5 cursor-not-allowed"
-                    title="English version coming soon"
-                  >
-                    EN
-                  </span>
+          <Reveal>
+            <div className="bg-white rounded-[24px] border shadow-[0_4px_16px_rgba(14,31,61,0.08)] grid lg:grid-cols-12 gap-10 lg:gap-14 p-6 sm:p-10" style={{ borderColor: C.border }}>
+              <div className="lg:col-span-5 rounded-[18px] flex items-center justify-center p-8 sm:p-12" style={{ background: C.surface }}>
+                <div className="relative w-full max-w-[340px] aspect-[2/3] rounded-[6px] overflow-hidden shadow-[0_30px_60px_-24px_rgba(8,18,37,.55)]">
+                  <Image src="/representation.png" alt="Robotique Moderne — Guide Complet pour Débutants" fill sizes="(max-width: 1024px) 90vw, 30vw" className="object-cover" priority />
                 </div>
-                <span className="mono text-[10px] text-[var(--faint)] italic">English version coming soon</span>
               </div>
 
-              <h2 className="display text-[var(--ink)] text-[clamp(1.9rem,4vw,3.2rem)] mb-3">
-                Robotique Moderne
-              </h2>
-              <p className="text-[var(--muted)] text-[16px] italic mb-2">Guide Complet pour Débutants</p>
-              <p className="mono text-[11px] text-[var(--faint)] mb-9">
-                By Jean-Claude J. Desulme · Dex Atomes LLC
-              </p>
+              <div className="lg:col-span-7">
+                <div className="flex items-center gap-3 flex-wrap">
+                  <span className="text-[11px] font-bold tracking-[0.08em] uppercase px-3 py-1.5 rounded-full" style={{ color: '#15803D', background: '#F0FDF4' }}>Available now · eBook</span>
+                  <div className="flex items-center rounded-full p-0.5" style={{ background: C.surface }}>
+                    <span className="text-[11px] font-bold px-3 py-1 rounded-full text-white" style={{ background: C.blue }}>FR</span>
+                    <span className="text-[11px] font-bold px-3 py-1 cursor-not-allowed" style={{ color: C.soft }} title="English version coming soon">EN</span>
+                  </div>
+                  <span className="text-[12px] italic" style={{ color: C.soft }}>English version coming soon</span>
+                </div>
 
-              <p className="text-[var(--muted)] text-[15.5px] leading-[1.9] mb-9 max-w-xl">
-                The practical guide to robotics, Arduino, ESP32, sensors, AI, drones, and real-world
-                projects. Written in French for beginners and future engineers. From theory to
-                practice — learn, understand, and build your own robots.
-              </p>
+                <h2 className="display text-[clamp(2rem,4vw,3.2rem)] mt-6" style={{ color: C.navy }}>Robotique Moderne</h2>
+                <p className="text-[16px] italic mt-1" style={{ color: C.navyLight }}>Guide Complet pour Débutants</p>
+                <p className="text-[12.5px] mt-2" style={{ color: C.soft }}>By Jean-Claude J. Desulme · Dex Atomes LLC</p>
 
-              <div className="flex flex-wrap gap-x-7 gap-y-3 mb-9 mono text-[11px] text-[var(--faint)]">
-                <span className="flex items-center gap-2"><BookOpen size={13} className="text-[var(--blue)]" /> 129 Pages</span>
-                <span className="flex items-center gap-2"><Wrench size={13} className="text-[var(--blue)]" /> 10 Chapters</span>
-                <span className="flex items-center gap-2"><Rocket size={13} className="text-[var(--blue)]" /> Hands-on Projects</span>
-                <span className="flex items-center gap-2"><Heart size={13} className="text-[var(--blue)]" /> Fully Illustrated</span>
-              </div>
-
-              <ul className="grid sm:grid-cols-2 gap-x-8 gap-y-3 mb-11">
-                {features.map(f => (
-                  <li key={f} className="flex items-center gap-2.5 text-[13.5px] text-[var(--ink-2)]">
-                    <CheckCircle2 size={13} className="text-[var(--blue)] shrink-0" /> {f}
-                  </li>
-                ))}
-              </ul>
-
-              <div className="flex items-center gap-7 flex-wrap mb-14">
-                <span className="display text-[var(--ink)] text-4xl">$9.99</span>
-                <button onClick={handleBuy} disabled={buying} className="btn btn-solid disabled:opacity-50">
-                  <ShoppingCart size={15} />
-                  {buying ? 'Processing...' : 'Buy eBook — $9.99'}
-                  <ArrowRight size={14} />
-                </button>
-              </div>
-
-              {/* Table of contents */}
-              <div className="hair-t pt-8">
-                <p className="mono text-[10px] tracking-[0.22em] uppercase text-[var(--faint)] mb-7">
-                  Table of Contents
+                <p className="text-[15.5px] leading-[1.8] mt-6 max-w-xl" style={{ color: C.navyLight }}>
+                  The practical guide to robotics, Arduino, ESP32, sensors, AI, drones, and real-world projects. Written in French
+                  for beginners and future engineers. From theory to practice — learn, understand, and build your own robots.
                 </p>
-                <div className="grid sm:grid-cols-2 gap-x-10">
-                  {chapters.map((ch, i) => (
-                    <div key={ch} className="flex items-baseline gap-4 py-3 hair-b">
-                      <span className="mono text-[10px] text-[var(--blue)]">
-                        {String(i + 1).padStart(2, '0')}
-                      </span>
-                      <span className="text-[13.5px] text-[var(--ink-2)]">{ch}</span>
+
+                <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-7">
+                  {[[BookOpen, '129 pages'], [Wrench, '10 chapters'], [Rocket, 'Hands-on projects'], [Heart, 'Fully illustrated']].map(([I, t]: any) => (
+                    <div key={t} className="rounded-[14px] px-3 py-3 flex items-center gap-2 text-[13px] font-semibold" style={{ background: C.surface, color: C.navy }}>
+                      <I size={15} color={C.blue} /> {t}
                     </div>
                   ))}
                 </div>
-              </div>
-            </Reveal>
-          </div>
-        </div>
-      </section>
 
-      {/* Full catalogue */}
-      <section className="py-20 lg:py-24 hair-t">
-        <div className="max-w-[1400px] mx-auto px-6 sm:px-10">
-          <Reveal>
-            <Eyebrow num="02" label="All Books" className="mb-14" />
+                <ul className="grid sm:grid-cols-2 gap-x-8 gap-y-2.5 mt-7">
+                  {features.map(f => (
+                    <li key={f} className="flex items-center gap-2.5 text-[14px]" style={{ color: C.navyLight }}>
+                      <CheckCircle2 size={15} color="#22C55E" className="shrink-0" /> {f}
+                    </li>
+                  ))}
+                </ul>
+
+                <div className="flex items-center gap-6 flex-wrap mt-9">
+                  <span className="text-[34px] font-bold tracking-[-0.02em]" style={{ color: C.navy }}>$9.99</span>
+                  <button onClick={handleBuy} disabled={buying}
+                    className="inline-flex items-center gap-2 h-12 px-6 rounded-[14px] text-white text-[15px] font-semibold shadow-[0_10px_24px_-10px_rgba(37,99,235,.8)] hover:brightness-110 disabled:opacity-50"
+                    style={{ background: C.blue }}>
+                    <ShoppingCart size={16} />
+                    {buying ? 'Processing...' : 'Buy eBook — $9.99'}
+                    <ArrowRight size={15} />
+                  </button>
+                </div>
+                <p className="text-[12.5px] mt-3" style={{ color: C.soft }}>Instant download after payment · Secure checkout</p>
+
+                {/* Table of contents */}
+                <div className="mt-9 rounded-[18px] p-5 sm:p-6" style={{ background: C.surface }}>
+                  <p className="text-[11px] font-bold tracking-[0.12em] uppercase" style={{ color: C.blue }}>Table of contents</p>
+                  <div className="grid sm:grid-cols-2 gap-x-8 mt-3">
+                    {chapters.map((ch, i) => (
+                      <div key={ch} className="flex items-baseline gap-3 py-2.5 border-b last:border-b-0" style={{ borderColor: C.border }}>
+                        <span className="text-[12px] font-bold w-6" style={{ color: C.blue }}>{String(i + 1).padStart(2, '0')}</span>
+                        <span className="text-[14px]" style={{ color: C.navy }}>{ch}</span>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </div>
           </Reveal>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-14">
+          {/* Full catalogue */}
+          <div className="flex flex-wrap items-end justify-between gap-4 mt-20">
+            <div>
+              <p className="text-[11px] font-bold tracking-[0.14em] uppercase" style={{ color: C.blue }}>All books</p>
+              <h2 className="display text-[clamp(1.8rem,3.4vw,2.6rem)] mt-2" style={{ color: C.navy }}>The DexAtomes library</h2>
+            </div>
+            <Link href="/parts" className="inline-flex items-center gap-2 text-[14px] font-semibold" style={{ color: C.blue }}>
+              <Wrench size={15} /> Get the parts used in the books <ArrowRight size={14} />
+            </Link>
+          </div>
+
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
             {books.map((b, i) => (
               <Reveal key={b.title} delay={(i % 3) * 70}>
-                <article className="group">
-                  <div className="plate raw aspect-[3/4] mb-6">
-                    <Image
-                      src={b.img}
-                      alt={b.title}
-                      fill
-                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                      className={`object-cover ${!b.real ? 'opacity-35' : ''}`}
-                    />
-                    {b.real ? (
-                      <span className="absolute top-4 left-4 mono text-[9px] tracking-[0.2em] uppercase text-[var(--blue)] border border-[var(--blue)]/50 px-2.5 py-1 bg-[var(--bg)]/60">
-                        {b.tag}
-                      </span>
-                    ) : (
-                      <div className="absolute inset-0 flex flex-col items-center justify-center gap-2">
-                        <span className="mono text-[11px] tracking-[0.24em] uppercase text-[var(--ink-2)]">
-                          Coming Soon
-                        </span>
-                        <span className="mono text-[10px] tracking-[0.24em] text-[var(--faint)]">2027</span>
-                      </div>
-                    )}
+                <article className="bg-white rounded-[20px] border shadow-[0_4px_16px_rgba(14,31,61,0.08)] p-5 h-full flex flex-col transition-transform hover:-translate-y-1" style={{ borderColor: C.border }}>
+                  <div className="rounded-[14px] flex items-center justify-center py-8" style={{ background: C.surface }}>
+                    <div className="relative w-[58%] aspect-[3/4] rounded-[4px] overflow-hidden shadow-[0_20px_36px_-16px_rgba(8,18,37,.55)]">
+                      <Image src={b.img} alt={b.title} fill sizes="(max-width: 640px) 60vw, 20vw" className="object-cover" />
+                    </div>
                   </div>
-
-                  <p className="text-[var(--ink)] text-[15px] font-medium">{b.title}</p>
-                  <p className="text-[var(--muted)] text-[12.5px] mt-1.5">{b.sub}</p>
-
-                  <div className="flex items-center justify-between mt-5 pt-4 hair-t">
-                    <span className="mono text-[13px] text-[var(--blue)]">{b.price}</span>
-
-                    {b.tag === 'Available' ? (
-                      <button
-                        onClick={handleBuy}
-                        disabled={buying}
-                        className="mono text-[10px] tracking-[0.16em] uppercase text-[var(--ink)] inline-flex items-center gap-2 hover:text-[var(--blue)] transition-colors disabled:opacity-50"
-                      >
-                        <Download size={12} /> Buy eBook
-                      </button>
-                    ) : (
-                      /* Was an inert button; now a real mailto so the control does what it says. */
-                      <a
-                        href={`mailto:${contact.email}?subject=${encodeURIComponent(`Notify me — ${b.title}`)}`}
-                        className="mono text-[10px] tracking-[0.16em] uppercase text-[var(--faint)] inline-flex items-center gap-2 hover:text-[var(--blue)] transition-colors"
-                      >
-                        <Bell size={11} /> Notify Me
-                      </a>
-                    )}
+                  <div className="flex items-center justify-between mt-5">
+                    {b.real
+                      ? <span className="text-[10.5px] font-bold tracking-[0.06em] uppercase px-2.5 py-1 rounded-full" style={{ color: '#15803D', background: '#F0FDF4' }}>Available now</span>
+                      : <span className="text-[10.5px] font-bold tracking-[0.06em] uppercase px-2.5 py-1 rounded-full" style={{ color: '#B45309', background: '#FFFBEB' }}>{b.tag}</span>}
+                    <span className="text-[18px] font-bold" style={{ color: C.navy }}>{b.price}</span>
                   </div>
+                  <p className="text-[17px] font-bold mt-3" style={{ color: C.navy }}>{b.title}</p>
+                  <p className="text-[13px] mt-1 flex-1" style={{ color: C.soft }}>{b.sub}</p>
+                  {b.real ? (
+                    <button onClick={handleBuy} disabled={buying}
+                      className="mt-5 h-11 rounded-[12px] text-white text-[14px] font-semibold inline-flex items-center justify-center gap-2 hover:brightness-110 disabled:opacity-50"
+                      style={{ background: C.blue }}>
+                      <Download size={15} /> Buy eBook
+                    </button>
+                  ) : (
+                    <a href={`mailto:${contact.email}?subject=${encodeURIComponent(`Notify me — ${b.title}`)}`}
+                      className="mt-5 h-11 rounded-[12px] text-[14px] font-semibold inline-flex items-center justify-center gap-2 border hover:bg-[#F8FAFC]"
+                      style={{ borderColor: C.border, color: C.navy }}>
+                      <Bell size={15} /> Notify me when it&apos;s out
+                    </a>
+                  )}
                 </article>
               </Reveal>
             ))}
           </div>
 
-          <Reveal delay={140}>
-            <div className="flex flex-wrap gap-4 mt-20">
-              <Link href="/contact" className="btn btn-ghost">
-                Ask a Question
-              </Link>
-              <Link href="/" className="btn btn-ghost">
-                Back Home
-              </Link>
-            </div>
-          </Reveal>
+          <div className="flex flex-wrap gap-3 mt-14">
+            <Link href="/contact" className="inline-flex items-center h-11 px-5 rounded-[12px] text-[14px] font-semibold border bg-white" style={{ borderColor: C.border, color: C.navy }}>Ask a question</Link>
+            <Link href="/" className="inline-flex items-center h-11 px-5 rounded-[12px] text-[14px] font-semibold border bg-white" style={{ borderColor: C.border, color: C.navy }}>Back home</Link>
+          </div>
         </div>
       </section>
     </>
