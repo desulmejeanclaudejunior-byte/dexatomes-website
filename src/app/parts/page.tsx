@@ -115,14 +115,14 @@ export default function PartsPage() {
         <div className="max-w-[1400px] mx-auto px-6 sm:px-10 grid gap-8 md:grid-cols-2">
           {kits.map((k, i) => (
             <Reveal key={k.id} delay={60 * i}>
-              <div id={k.id} className="border border-[var(--line,#e5e7eb)] rounded-2xl p-8 h-full scroll-mt-28">
+              <div id={k.id} className="border border-[var(--hair-2)] rounded-2xl p-8 h-full scroll-mt-28">
                 <p className="text-[13px] tracking-wide uppercase text-[var(--blue)]">{k.course}</p>
                 <h2 className="text-[var(--ink)] text-2xl font-semibold mt-2">{k.title}</h2>
                 <p className="text-[var(--muted)] mt-3 leading-relaxed">{k.why}</p>
                 <ul className="mt-6 space-y-3">
                   {k.items.map(([name, q, img]) => (
                     <li key={name} className="flex items-center gap-4">
-                      <a href={buy(q)} target="_blank" rel="noopener noreferrer sponsored" className="relative shrink-0 w-20 h-20 rounded-xl overflow-hidden bg-white border border-[var(--line,#e5e7eb)]">
+                      <a href={buy(q)} target="_blank" rel="noopener noreferrer sponsored" className="relative shrink-0 w-20 h-20 rounded-xl overflow-hidden bg-white border border-[var(--hair-2)]">
                         <img src={`/parts/${img}.jpg`} alt={`${name} (example photo)`} loading="lazy" className="w-full h-full object-cover" />
                         <span className="absolute bottom-0 inset-x-0 bg-black/55 text-white text-[9px] text-center py-0.5">Example</span>
                       </a>
