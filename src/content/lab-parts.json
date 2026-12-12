@@ -1,0 +1,874 @@
+[
+ {
+  "id": "drone",
+  "title": "FPV Drone",
+  "tagline": "A 5-inch racing drone you wire and tune yourself",
+  "level": "Intermediate",
+  "time": "2 to 4 weekends",
+  "cost": "$250 – $600",
+  "color": "#0EA5E9",
+  "paths": [
+   {
+    "id": "kit",
+    "title": "Buy a complete kit"
+   },
+   {
+    "id": "parts",
+    "title": "Choose each part"
+   },
+   {
+    "id": "print",
+    "title": "3D-print the frame"
+   }
+  ],
+  "parts": [
+   {
+    "name": "FPV drone kit (DIY, 5-inch)",
+    "why": "Frame, motors, flight controller, ESC, camera and video transmitter that are made to work together.",
+    "price": "$180 – $300",
+    "q": "5 inch FPV drone kit DIY ELRS",
+    "img": "frame",
+    "paths": [
+     "kit"
+    ]
+   },
+   {
+    "name": "5-inch carbon fibre frame",
+    "why": "The body. Carbon is light and survives crashes.",
+    "price": "$25 – $50",
+    "q": "5 inch FPV carbon fiber frame",
+    "img": "frame",
+    "paths": [
+     "parts"
+    ]
+   },
+   {
+    "name": "Frame print file + PETG or nylon filament",
+    "why": "Free frame designs on Printables or Thingiverse. Print spares: a printed frame breaks more easily than carbon.",
+    "price": "$15 – $25",
+    "q": "PETG filament 1.75mm",
+    "img": "printer3d",
+    "paths": [
+     "print"
+    ]
+   },
+   {
+    "name": "4 × brushless motors (2207, about 1800 KV for 6S)",
+    "why": "They spin the propellers. 2207 is the motor size, KV is its speed per volt.",
+    "price": "$60 – $90",
+    "q": "2207 1800KV brushless motor 4 pack",
+    "img": "motor",
+    "paths": [
+     "parts",
+     "print"
+    ]
+   },
+   {
+    "name": "Flight controller + 4-in-1 ESC stack (F405 or F7, 45 A)",
+    "why": "The brain keeps the drone level; the ESC drives the four motors.",
+    "price": "$70 – $110",
+    "q": "F405 flight controller 45A 4in1 ESC stack",
+    "img": "fc",
+    "paths": [
+     "parts",
+     "print"
+    ]
+   },
+   {
+    "name": "FPV camera + video transmitter",
+    "why": "So you can see from the drone. Analog is cheapest; digital looks sharper.",
+    "price": "$40 – $180",
+    "q": "FPV camera VTX combo",
+    "img": "fpvcam",
+    "paths": [
+     "parts",
+     "print"
+    ]
+   },
+   {
+    "name": "ExpressLRS receiver (2.4 GHz)",
+    "why": "Receives your sticks from the radio. Tiny, long range, cheap.",
+    "price": "$12 – $20",
+    "q": "ExpressLRS 2.4GHz receiver",
+    "img": null,
+    "paths": null
+   },
+   {
+    "name": "Radio transmitter with ExpressLRS",
+    "why": "The controller in your hands. It also plugs into a simulator to learn.",
+    "price": "$60 – $150",
+    "q": "ExpressLRS radio transmitter",
+    "img": "radio",
+    "paths": null
+   },
+   {
+    "name": "FPV goggles",
+    "why": "Show the camera's video live. Box goggles are a good start.",
+    "price": "$80 – $450",
+    "q": "FPV goggles",
+    "img": "goggles",
+    "paths": null
+   },
+   {
+    "name": "2 × 6S LiPo batteries (1100 – 1300 mAh) + XT60",
+    "why": "Power. One flight is about 3 to 5 minutes, so two packs help.",
+    "price": "$60 – $90",
+    "q": "6S 1300mAh LiPo XT60",
+    "img": "lipo",
+    "paths": null
+   },
+   {
+    "name": "LiPo balance charger",
+    "why": "Charges each cell evenly. Never charge LiPos with anything else.",
+    "price": "$40 – $70",
+    "q": "LiPo balance charger",
+    "img": null,
+    "paths": null
+   },
+   {
+    "name": "5-inch propellers (several sets)",
+    "why": "You will break some. Buy at least four sets.",
+    "price": "$10 – $20",
+    "q": "5 inch FPV propellers",
+    "img": "propeller",
+    "paths": null
+   }
+  ],
+  "tools": [
+   {
+    "name": "Temperature-controlled soldering iron (60 W+)",
+    "why": "Battery pads need heat. A weak iron makes bad joints.",
+    "price": null,
+    "q": "temperature controlled soldering iron 60W",
+    "img": "solder",
+    "paths": null
+   },
+   {
+    "name": "Solder (63/37) and flux",
+    "why": "Flux makes solder flow and joints shine.",
+    "price": null,
+    "q": "63/37 solder flux",
+    "img": "solder",
+    "paths": null
+   },
+   {
+    "name": "Hex drivers 1.5, 2 and 2.5 mm",
+    "why": "For frame and motor screws.",
+    "price": null,
+    "q": "hex driver set 1.5 2 2.5mm",
+    "img": null,
+    "paths": null
+   },
+   {
+    "name": "Smoke stopper",
+    "why": "Plug it between battery and drone the first time: a short circuit lights it instead of burning the board.",
+    "price": null,
+    "q": "FPV smoke stopper XT60",
+    "img": null,
+    "paths": null
+   },
+   {
+    "name": "Multimeter",
+    "why": "Check for shorts before plugging in a battery.",
+    "price": null,
+    "q": "digital multimeter",
+    "img": "dmm",
+    "paths": null
+   },
+   {
+    "name": "LiPo safety bag, zip ties, heat-shrink, blue threadlocker",
+    "why": "Safe charging and a tidy, tight build.",
+    "price": null,
+    "q": "LiPo safety bag",
+    "img": null,
+    "paths": null
+   }
+  ]
+ },
+ {
+  "id": "rocket",
+  "title": "Model Rocket",
+  "tagline": "Design it, check its stability, launch it",
+  "level": "Beginner",
+  "time": "1 to 2 weekends",
+  "cost": "$15 – $90",
+  "color": "#F97316",
+  "paths": [
+   {
+    "id": "kit",
+    "title": "Model rocket kit"
+   },
+   {
+    "id": "scratch",
+    "title": "Design my own"
+   },
+   {
+    "id": "water",
+    "title": "Water rocket"
+   }
+  ],
+  "parts": [
+   {
+    "name": "Beginner model rocket kit",
+    "why": "Body tube, nose cone, fins, engine mount and parachute, made to fit.",
+    "price": "$15 – $35",
+    "q": "Estes beginner model rocket kit",
+    "img": "rocketkit",
+    "paths": [
+     "kit"
+    ]
+   },
+   {
+    "name": "Body tube (BT-50 or BT-55 size)",
+    "why": "The rocket's body. Cardboard tubes are light and strong enough.",
+    "price": "$5 – $10",
+    "q": "model rocket body tube BT-50",
+    "img": "rocketkit",
+    "paths": [
+     "scratch"
+    ]
+   },
+   {
+    "name": "Nose cone (bought or 3D-printed)",
+    "why": "A pointed nose lowers drag and keeps the weight forward.",
+    "price": "$4 – $8",
+    "q": "model rocket nose cone BT-50",
+    "img": "rocketkit",
+    "paths": [
+     "scratch"
+    ]
+   },
+   {
+    "name": "Fin material (3 mm balsa or printed fins)",
+    "why": "Fins at the back keep the rocket pointing straight.",
+    "price": "$4 – $8",
+    "q": "balsa sheet 3mm",
+    "img": null,
+    "paths": [
+     "scratch"
+    ]
+   },
+   {
+    "name": "Engine mount kit (motor tube, rings, hook)",
+    "why": "Holds the motor and passes its push to the body.",
+    "price": "$5 – $8",
+    "q": "model rocket engine mount kit 18mm",
+    "img": "rocketmotor",
+    "paths": [
+     "scratch"
+    ]
+   },
+   {
+    "name": "Parachute (30 – 45 cm) + shock cord",
+    "why": "Brings the rocket down softly so you can fly it again.",
+    "price": "$6 – $12",
+    "q": "model rocket parachute 18 inch",
+    "img": "parachute",
+    "paths": [
+     "scratch"
+    ]
+   },
+   {
+    "name": "Launch pad and launch controller",
+    "why": "The pad holds the rocket upright; the controller fires the motor from a safe distance.",
+    "price": "$30 – $45",
+    "q": "model rocket launch pad controller",
+    "img": "launchpad",
+    "paths": [
+     "kit",
+     "scratch"
+    ]
+   },
+   {
+    "name": "Certified model rocket motors (A8-3, B6-4, C6-5)",
+    "why": "Store-bought, tested motors. Start small: B6-4 means class B, 6 newtons of thrust, 4 seconds before the parachute.",
+    "price": "$15 per pack of 3",
+    "q": "Estes B6-4 rocket engines",
+    "img": "rocketmotor",
+    "paths": [
+     "kit",
+     "scratch"
+    ]
+   },
+   {
+    "name": "Recovery wadding",
+    "why": "Protects the parachute from the motor's ejection gas.",
+    "price": "$5",
+    "q": "model rocket recovery wadding",
+    "img": null,
+    "paths": [
+     "kit",
+     "scratch"
+    ]
+   },
+   {
+    "name": "Corrugated plastic or thick card for fins",
+    "why": "Light, stiff fins that survive landings.",
+    "price": "$3",
+    "q": "corrugated plastic sheet",
+    "img": null,
+    "paths": [
+     "water"
+    ]
+   },
+   {
+    "name": "Water rocket launcher + bike pump with a gauge",
+    "why": "The launcher holds the bottle and seals it; the gauge shows the pressure.",
+    "price": "$20 – $40",
+    "q": "water rocket launcher",
+    "img": "waterrocket",
+    "paths": [
+     "water"
+    ]
+   }
+  ],
+  "tools": [
+   {
+    "name": "Hobby knife and cutting mat",
+    "why": "Clean cuts on tubes and fins.",
+    "price": null,
+    "q": "hobby knife cutting mat",
+    "img": "knife",
+    "paths": null
+   },
+   {
+    "name": "Wood glue or plastic glue, sandpaper",
+    "why": "Strong fin joints and smooth edges.",
+    "price": null,
+    "q": "wood glue",
+    "img": null,
+    "paths": null
+   },
+   {
+    "name": "Safety glasses",
+    "why": "For everyone at the launch.",
+    "price": null,
+    "q": "safety glasses",
+    "img": null,
+    "paths": null
+   }
+  ]
+ },
+ {
+  "id": "robot",
+  "title": "Obstacle-Avoiding Robot",
+  "tagline": "An Arduino robot car that sees walls and turns",
+  "level": "Beginner",
+  "time": "1 weekend",
+  "cost": "$35 – $70",
+  "color": "#8B5CF6",
+  "paths": [
+   {
+    "id": "kit",
+    "title": "Robot car kit"
+   },
+   {
+    "id": "parts",
+    "title": "Buy the parts"
+   },
+   {
+    "id": "print",
+    "title": "3D-print the chassis"
+   }
+  ],
+  "parts": [
+   {
+    "name": "2WD smart robot car kit",
+    "why": "Chassis, two geared motors, wheels, caster, battery holder, and often the driver and sensor.",
+    "price": "$20 – $40",
+    "q": "2WD smart robot car chassis kit Arduino",
+    "img": "chassis",
+    "paths": [
+     "kit"
+    ]
+   },
+   {
+    "name": "Robot chassis (acrylic plate + caster)",
+    "why": "The base everything mounts on.",
+    "price": "$8 – $12",
+    "q": "2WD robot chassis acrylic",
+    "img": "chassis",
+    "paths": [
+     "parts"
+    ]
+   },
+   {
+    "name": "Chassis print file + PLA filament",
+    "why": "Free 2WD chassis designs on Printables. PLA is fine for a small robot.",
+    "price": "$5",
+    "q": "PLA filament 1.75mm",
+    "img": "printer3d",
+    "paths": [
+     "print"
+    ]
+   },
+   {
+    "name": "2 × TT geared DC motors + wheels",
+    "why": "Yellow gear motors: slow, strong, made for small robots.",
+    "price": "$8 – $12",
+    "q": "TT gear motor wheels",
+    "img": null,
+    "paths": [
+     "parts",
+     "print"
+    ]
+   },
+   {
+    "name": "Arduino Uno (or compatible)",
+    "why": "The brain that runs your code.",
+    "price": "$10 – $25",
+    "q": "Arduino Uno R3",
+    "img": "uno",
+    "paths": null
+   },
+   {
+    "name": "L298N motor driver",
+    "why": "The Arduino can't power motors directly; the driver switches the big current for it.",
+    "price": "$4 – $7",
+    "q": "L298N motor driver",
+    "img": "l298n",
+    "paths": [
+     "parts",
+     "print"
+    ]
+   },
+   {
+    "name": "HC-SR04 ultrasonic sensor",
+    "why": "The robot's eyes: it measures distance with sound echoes.",
+    "price": "$3",
+    "q": "HC-SR04 ultrasonic sensor",
+    "img": "hcsr04",
+    "paths": [
+     "parts",
+     "print"
+    ]
+   },
+   {
+    "name": "Battery pack: 2 × 18650 cells + holder, or 6 × AA",
+    "why": "7 to 9 volts for the motors and the Arduino.",
+    "price": "$8 – $15",
+    "q": "2 x 18650 battery holder switch",
+    "img": "holder18650",
+    "paths": null
+   },
+   {
+    "name": "Jumper wires (male–female and male–male) + switch",
+    "why": "Connect everything without soldering, and turn it off between runs.",
+    "price": "$5",
+    "q": "dupont jumper wires",
+    "img": "jumper",
+    "paths": null
+   }
+  ],
+  "tools": [
+   {
+    "name": "Small screwdrivers",
+    "why": "For the chassis and the driver's screw terminals.",
+    "price": null,
+    "q": "precision screwdriver set",
+    "img": null,
+    "paths": null
+   },
+   {
+    "name": "USB cable for the Arduino",
+    "why": "To upload code.",
+    "price": null,
+    "q": "USB A to B cable Arduino",
+    "img": null,
+    "paths": null
+   },
+   {
+    "name": "Multimeter",
+    "why": "Check battery voltage and find bad connections.",
+    "price": null,
+    "q": "digital multimeter",
+    "img": "dmm",
+    "paths": null
+   },
+   {
+    "name": "Soldering iron (optional)",
+    "why": "Only if your motors don't come with wires attached.",
+    "price": null,
+    "q": "soldering iron kit",
+    "img": "solder",
+    "paths": null
+   }
+  ]
+ },
+ {
+  "id": "arm",
+  "title": "Robot Arm",
+  "tagline": "A four-servo desktop arm you steer with knobs, then teach to repeat moves",
+  "level": "Beginner",
+  "time": "1 to 2 weekends",
+  "cost": "$40 – $80",
+  "color": "#EC4899",
+  "paths": [
+   {
+    "id": "kit",
+    "title": "Acrylic arm kit"
+   },
+   {
+    "id": "print",
+    "title": "3D-print the arm"
+   },
+   {
+    "id": "scratch",
+    "title": "Cardboard or wood"
+   }
+  ],
+  "parts": [
+   {
+    "name": "4-servo acrylic robot arm kit",
+    "why": "Base, shoulder, elbow and claw parts with screws. Many kits include the 4 servos: check before buying them.",
+    "price": "$15 – $35",
+    "q": "4 DOF acrylic robot arm kit SG90",
+    "img": null,
+    "paths": [
+     "kit"
+    ]
+   },
+   {
+    "name": "Arm print file + PLA filament",
+    "why": "Free 4-servo SG90 arm designs on Printables. About 150 g of PLA.",
+    "price": "$5",
+    "q": "PLA filament 1.75mm",
+    "img": "printer3d",
+    "paths": [
+     "print"
+    ]
+   },
+   {
+    "name": "Stiff cardboard, popsicle sticks or 3 mm plywood",
+    "why": "The arm's links. Light is better: small servos are weak.",
+    "price": "$0 – $5",
+    "q": "craft sticks jumbo",
+    "img": null,
+    "paths": [
+     "scratch"
+    ]
+   },
+   {
+    "name": "4 × SG90 or MG90S micro servos",
+    "why": "One per joint. MG90S have metal gears and survive mistakes better.",
+    "price": "$8 – $15",
+    "q": "MG90S micro servo 4 pack",
+    "img": "servo",
+    "paths": [
+     "print",
+     "scratch"
+    ]
+   },
+   {
+    "name": "Arduino Uno (or compatible)",
+    "why": "Reads the knobs and drives the servos.",
+    "price": "$10 – $25",
+    "q": "Arduino Uno R3",
+    "img": "uno",
+    "paths": null
+   },
+   {
+    "name": "4 × 10 kΩ potentiometers (knobs)",
+    "why": "One knob per joint: you turn it, the joint follows.",
+    "price": "$3 – $6",
+    "q": "10k potentiometer breadboard knob",
+    "img": "pot",
+    "paths": null
+   },
+   {
+    "name": "2 × push buttons",
+    "why": "Save a pose, play the sequence.",
+    "price": "$2",
+    "q": "tactile push button 12mm",
+    "img": "breadboard",
+    "paths": null
+   },
+   {
+    "name": "Breadboard + jumper wires",
+    "why": "Connect everything without soldering.",
+    "price": "$6 – $10",
+    "q": "breadboard jumper wires kit",
+    "img": "breadboard",
+    "paths": null
+   },
+   {
+    "name": "5 V 2 A power supply + DC jack adapter",
+    "why": "Four servos need more current than the Arduino can give. A phone charger with a cut USB cable also works.",
+    "price": "$6 – $10",
+    "q": "5V 2A power supply DC barrel jack adapter",
+    "img": "supply5v",
+    "paths": null
+   }
+  ],
+  "tools": [
+   {
+    "name": "Small Phillips screwdrivers",
+    "why": "Servo horns and kit screws are tiny.",
+    "price": null,
+    "q": "precision screwdriver set",
+    "img": null,
+    "paths": null
+   },
+   {
+    "name": "Hot glue gun",
+    "why": "Fixes servos and links on the cardboard or wood arm.",
+    "price": null,
+    "q": "mini hot glue gun",
+    "img": null,
+    "paths": [
+     "scratch"
+    ]
+   },
+   {
+    "name": "Hobby knife and ruler",
+    "why": "Clean cuts for cardboard or wood links.",
+    "price": null,
+    "q": "hobby knife",
+    "img": "knife",
+    "paths": [
+     "scratch"
+    ]
+   },
+   {
+    "name": "Multimeter (optional)",
+    "why": "Check the 5 V supply before connecting the servos.",
+    "price": null,
+    "q": "digital multimeter",
+    "img": "dmm",
+    "paths": null
+   }
+  ]
+ },
+ {
+  "id": "smarthome",
+  "title": "Smart Home Sensor",
+  "tagline": "Read your room's temperature and switch a fan from your phone",
+  "level": "Beginner",
+  "time": "1 weekend",
+  "cost": "$20 – $40",
+  "color": "#06B6D4",
+  "paths": [
+   {
+    "id": "arduino",
+    "title": "Write the code"
+   },
+   {
+    "id": "esphome",
+    "title": "Home Assistant (no code)"
+   }
+  ],
+  "parts": [
+   {
+    "name": "ESP32 development board",
+    "why": "A small computer with Wi-Fi and Bluetooth built in.",
+    "price": "$6 – $12",
+    "q": "ESP32 development board",
+    "img": "esp32",
+    "paths": null
+   },
+   {
+    "name": "DHT22 temperature and humidity sensor",
+    "why": "Measures the room. Modules with 3 pins already have the resistor.",
+    "price": "$4 – $6",
+    "q": "DHT22 module",
+    "img": "dht22",
+    "paths": null
+   },
+   {
+    "name": "1-channel 5 V relay module",
+    "why": "An electric switch the ESP32 can turn on and off.",
+    "price": "$2 – $4",
+    "q": "5V 1 channel relay module",
+    "img": "relay",
+    "paths": null
+   },
+   {
+    "name": "Breadboard + jumper wires",
+    "why": "Connect everything without soldering.",
+    "price": "$6 – $10",
+    "q": "breadboard jumper wires kit",
+    "img": "breadboard",
+    "paths": null
+   },
+   {
+    "name": "USB cable + 5 V phone charger",
+    "why": "Powers the board.",
+    "price": "$5",
+    "q": "micro USB cable",
+    "img": null,
+    "paths": null
+   },
+   {
+    "name": "Small 5 V or 12 V fan or LED strip (with its adapter)",
+    "why": "Something safe to switch with the relay.",
+    "price": "$5 – $12",
+    "q": "5V USB fan small",
+    "img": null,
+    "paths": null
+   },
+   {
+    "name": "A computer or Raspberry Pi running Home Assistant",
+    "why": "Home Assistant is the free app that shows and automates all your devices.",
+    "price": "$0 – $100",
+    "q": "Raspberry Pi 4 kit",
+    "img": null,
+    "paths": [
+     "esphome"
+    ]
+   }
+  ],
+  "tools": [
+   {
+    "name": "Multimeter (optional)",
+    "why": "Check the 3.3 V and 5 V pins if something doesn't work.",
+    "price": null,
+    "q": "digital multimeter",
+    "img": "dmm",
+    "paths": null
+   }
+  ]
+ },
+ {
+  "id": "solar",
+  "title": "Solar Power Kit",
+  "tagline": "Lights and phone charging from the sun",
+  "level": "Beginner",
+  "time": "1 weekend",
+  "cost": "$250 – $500",
+  "color": "#EAB308",
+  "paths": [
+   {
+    "id": "kit",
+    "title": "Power station + panel"
+   },
+   {
+    "id": "parts",
+    "title": "Build it from parts"
+   }
+  ],
+  "parts": [
+   {
+    "name": "Portable power station (300 – 500 Wh)",
+    "why": "Battery, charge controller, outlets and USB in one box.",
+    "price": "$200 – $400",
+    "q": "portable power station 500Wh",
+    "img": "powerstation",
+    "paths": [
+     "kit"
+    ]
+   },
+   {
+    "name": "Solar panel, 100 W",
+    "why": "Makes about 400 to 500 Wh on a sunny day.",
+    "price": "$70 – $120",
+    "q": "100W 12V solar panel",
+    "img": "solarpanel",
+    "paths": null
+   },
+   {
+    "name": "MPPT charge controller, 20 A",
+    "why": "Charges the battery safely and gets the most from the panel.",
+    "price": "$30 – $80",
+    "q": "20A MPPT charge controller",
+    "img": null,
+    "paths": [
+     "parts"
+    ]
+   },
+   {
+    "name": "LiFePO4 battery, 12 V 50 Ah",
+    "why": "Stores the energy for the night. LiFePO4 is safe and lasts thousands of cycles.",
+    "price": "$130 – $250",
+    "q": "12V 50Ah LiFePO4 battery",
+    "img": "lifepo4",
+    "paths": [
+     "parts"
+    ]
+   },
+   {
+    "name": "Inline fuse 25 A + holder",
+    "why": "Protects the battery cable from a short circuit. It goes next to the battery.",
+    "price": "$8 – $15",
+    "q": "inline fuse holder 25A 10AWG",
+    "img": "fuse",
+    "paths": [
+     "parts"
+    ]
+   },
+   {
+    "name": "MC4 connectors + 10 AWG (6 mm²) solar cable",
+    "why": "Waterproof connectors and thick cable from the panel.",
+    "price": "$15 – $25",
+    "q": "MC4 10AWG solar cable",
+    "img": "mc4",
+    "paths": [
+     "parts"
+    ]
+   },
+   {
+    "name": "10 AWG battery cables with ring lugs",
+    "why": "Battery to controller. Thick wire keeps losses low.",
+    "price": "$10 – $15",
+    "q": "10 AWG battery cable ring terminal",
+    "img": null,
+    "paths": [
+     "parts"
+    ]
+   },
+   {
+    "name": "12 V LED bulbs + 12 V USB socket",
+    "why": "The loads: light and phone charging, straight from 12 V.",
+    "price": "$15 – $30",
+    "q": "12V LED bulb E27",
+    "img": null,
+    "paths": [
+     "parts"
+    ]
+   },
+   {
+    "name": "Panel mount or stand",
+    "why": "Holds the panel at the right angle, facing the sun.",
+    "price": "$20 – $40",
+    "q": "solar panel tilt mount bracket",
+    "img": null,
+    "paths": null
+   }
+  ],
+  "tools": [
+   {
+    "name": "Multimeter (DC volts)",
+    "why": "Check every voltage and polarity before connecting.",
+    "price": null,
+    "q": "digital multimeter",
+    "img": "dmm",
+    "paths": null
+   },
+   {
+    "name": "Wire stripper and crimper",
+    "why": "Clean cable ends and solid lugs.",
+    "price": null,
+    "q": "wire stripper crimper",
+    "img": "crimper",
+    "paths": null
+   },
+   {
+    "name": "MC4 crimp tool and spanner",
+    "why": "Make and unlock the solar connectors.",
+    "price": null,
+    "q": "MC4 crimping tool kit",
+    "img": "mc4",
+    "paths": [
+     "parts"
+    ]
+   },
+   {
+    "name": "Screwdrivers, safety glasses, gloves",
+    "why": "Safe wiring.",
+    "price": null,
+    "q": "insulated screwdriver set",
+    "img": null,
+    "paths": null
+   }
+  ]
+ }
+]

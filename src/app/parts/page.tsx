@@ -1,14 +1,15 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { ArrowRight, BookOpen, GraduationCap, ShieldCheck, Wrench } from 'lucide-react'
+import { ArrowDown, ArrowRight, BookOpen, Check, GraduationCap, MousePointerClick, Package, ShoppingCart, Smartphone, Wrench } from 'lucide-react'
+import labParts from '@/content/lab-parts.json'
 import Reveal from '@/components/Reveal'
 import Eyebrow from '@/components/Eyebrow'
 import Backdrop from '@/components/Backdrop'
 import { contact } from '@/content/site'
 
 export const metadata: Metadata = {
-  title: 'Parts for DEXUS Lab students | DexAtomes',
-  description: 'The boards, sensors, motors and tools used in the DEXUS Lab courses: Arduino, ESP32, robotics, drones and electronics kits.',
+  title: 'Parts to build your project | DexAtomes',
+  description: 'Every part for the DEXUS Lab projects and courses: drones, rockets, robots, a robot arm, smart home sensors and solar kits. Pick your project and buy on Amazon.',
 }
 
 // Amazon Associates tag: every sale through these links pays a commission.
@@ -84,6 +85,28 @@ const kits: Kit[] = [
 
 // Example photos: Wikimedia Commons, free licences (credits listed at the bottom of the page).
 const credits = [
+  { k: 'breadboard', title: "400 points breadboard.jpg", artist: "oomlout", lic: "CC BY-SA 2.0", page: "https://commons.wikimedia.org/wiki/File:400_points_breadboard.jpg" },
+  { k: 'crimper', title: "Wire ferrule crimper, KBT brand (closed).jpg", artist: "Retired electrician", lic: "CC0", page: "https://commons.wikimedia.org/wiki/File:Wire_ferrule_crimper,_KBT_brand_(closed).jpg" },
+  { k: 'dht22', title: "AM2302 (DHT22) digital temperature and humidity sensor module.jpg", artist: "Suyash Dwivedi", lic: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:AM2302_(DHT22)_digital_temperature_and_humidity_sensor_module.jpg" },
+  { k: 'fpvcam', title: "Runcam Eagle black FPV camera with bracket.jpg", artist: "Lucasbosch", lic: "CC BY-SA 3.0", page: "https://commons.wikimedia.org/wiki/File:Runcam_Eagle_black_FPV_camera_with_bracket.jpg" },
+  { k: 'fuse', title: "Broke Fuse.jpg", artist: "A7N8X", lic: "CC BY-SA 3.0", page: "https://commons.wikimedia.org/wiki/File:Broke_Fuse.jpg" },
+  { k: 'goggles', title: "DJI FPV Goggles V2.jpg", artist: "KKPCW", lic: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:DJI_FPV_Goggles_V2.jpg" },
+  { k: 'holder18650', title: "Comparison of 18650 and 21700 battery compartments 02.jpg", artist: "Retired electrician", lic: "CC0", page: "https://commons.wikimedia.org/wiki/File:Comparison_of_18650_and_21700_battery_compartments_02.jpg" },
+  { k: 'knife', title: "Various scalpels.png", artist: "Unknown author", lic: "Public domain", page: "https://commons.wikimedia.org/wiki/File:Various_scalpels.png" },
+  { k: 'launchpad', title: "Rocket Launch.gif", artist: "Glosome", lic: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:Rocket_Launch.gif" },
+  { k: 'rocketkit', title: "Rocket Repairs (3502547047).jpg", artist: "jurvetson", lic: "CC BY 2.0", page: "https://commons.wikimedia.org/wiki/File:Rocket_Repairs_(3502547047).jpg" },
+  { k: 'parachute', title: "Rocket Repairs (3502547047).jpg", artist: "jurvetson", lic: "CC BY 2.0", page: "https://commons.wikimedia.org/wiki/File:Rocket_Repairs_(3502547047).jpg" },
+  { k: 'rocketmotor', title: "Estes Model Rocket Motors.jpg", artist: "Cassavau", lic: "CC0", page: "https://commons.wikimedia.org/wiki/File:Estes_Model_Rocket_Motors.jpg" },
+  { k: 'lifepo4', title: "Lithium Iron Phosphate LiFePO4 Cells 700 Ah Amp Hours 3.25 Volts - 2.jpg", artist: "Yo-Co-Man", lic: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:Lithium_Iron_Phosphate_LiFePO4_Cells_700_Ah_Amp_Hours_3.25_Volts_-_2.jpg" },
+  { k: 'mc4', title: "MC4 Connector Front and Top View.jpg", artist: "Orion Lawlor", lic: "CC0", page: "https://commons.wikimedia.org/wiki/File:MC4_Connector_Front_and_Top_View.jpg" },
+  { k: 'pot', title: "Rotary Potentiometer.jpg", artist: "User:Zephyris", lic: "CC BY-SA 3.0", page: "https://commons.wikimedia.org/wiki/File:Rotary_Potentiometer.jpg" },
+  { k: 'powerstation', title: "Goal Zero Yeti 1400 Lithium Portable Power Station with WiFi Battery Pack with MacBook Pro - USB-C Power Delivery Specification (PD spec) (43467687445).jpg", artist: "Tony Webster from Minneapolis, Minnesota, United States", lic: "CC BY-SA 2.0", page: "https://commons.wikimedia.org/wiki/File:Goal_Zero_Yeti_1400_Lithium_Portable_Power_Station_with_WiFi_Battery_Pack_with_MacBook_Pro_-_USB-C_Power_Delivery_Specification_(PD_spec)_(43467687445).jpg" },
+  { k: 'printer3d', title: "Prusa i3 3D Printer - Reprap - Completed.jpg", artist: "John Abella", lic: "CC BY 2.0", page: "https://commons.wikimedia.org/wiki/File:Prusa_i3_3D_Printer_-_Reprap_-_Completed.jpg" },
+  { k: 'propeller', title: "Propeller of a Quadcopter - Side view.jpg", artist: "Ali.yusuf7", lic: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:Propeller_of_a_Quadcopter_-_Side_view.jpg" },
+  { k: 'radio', title: "2024 Dron DJI Mini 4 Pro (10).jpg", artist: "Jacek Halicki", lic: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:2024_Dron_DJI_Mini_4_Pro_(10).jpg" },
+  { k: 'solarpanel', title: "BP Solar 12V solar panel.jpg", artist: "JayCubby", lic: "CC BY 4.0", page: "https://commons.wikimedia.org/wiki/File:BP_Solar_12V_solar_panel.jpg" },
+  { k: 'waterrocket', title: "Figure 2 - Water Rocket.jpg", artist: "Joo Nath", lic: "CC BY 4.0", page: "https://commons.wikimedia.org/wiki/File:Figure_2_-_Water_Rocket.jpg" },
+  { k: 'supply5v', title: "CAT-B25-Power-Supply.jpg", artist: "MarcoTangerino", lic: "Public domain", page: "https://commons.wikimedia.org/wiki/File:CAT-B25-Power-Supply.jpg" },
   { k: 'uno', title: "Arduino Uno - R3.jpg", artist: "SparkFun Electronics from Boulder, USA", lic: "CC BY 2.0", page: "https://commons.wikimedia.org/wiki/File:Arduino_Uno_-_R3.jpg" },
   { k: 'dmm', title: "Cen-Tech Digital Multimeter (ii).jpg", artist: "Kshew12", lic: "CC BY-SA 3.0", page: "https://commons.wikimedia.org/wiki/File:Cen-Tech_Digital_Multimeter_(ii).jpg" },
   { k: 'resistors', title: "Electronic-Axial-Lead-Resistors-Array.jpg", artist: "Evan-Amos", lic: "Public domain", page: "https://commons.wikimedia.org/wiki/File:Electronic-Axial-Lead-Resistors-Array.jpg" },
@@ -106,6 +129,105 @@ const credits = [
   { k: 'lipo', title: "Lithium polymer battery (11.1 volts).jpg", artist: "Achimd", lic: "Public domain", page: "https://commons.wikimedia.org/wiki/File:Lithium_polymer_battery_(11.1_volts).jpg" },
 ]
 
+// The Lab projects of the DEXUS Lab app (exported from the app's guides, see the Lab section of its notes): the
+// app's "Get the parts for this build" button opens /parts#lab-<id>.
+type LabItem = { name: string; why: string; price: string | null; q: string; img: string | null; paths: string[] | null }
+type LabProject = { id: string; title: string; tagline: string; level: string; time: string; cost: string; color: string; paths: { id: string; title: string }[]; parts: LabItem[]; tools: LabItem[] }
+const projects = labParts as LabProject[]
+
+const ORANGE = '#F97316'
+
+function BuyButton({ q, label = 'Buy on Amazon', big = false }: { q: string; label?: string; big?: boolean }) {
+  return (
+    <a href={buy(q)} target="_blank" rel="noopener noreferrer sponsored"
+      className={`inline-flex items-center justify-center gap-2 rounded-full text-white font-bold shrink-0 transition-[filter] hover:brightness-110 shadow-[0_4px_14px_rgba(249,115,22,0.35)] ${big ? 'h-12 px-6 text-[15px]' : 'h-10 px-4 text-[13.5px]'}`}
+      style={{ background: ORANGE }}>
+      <ShoppingCart size={big ? 18 : 15} /> {label}
+    </a>
+  )
+}
+
+function Thumb({ img, alt, big = false }: { img: string | null; alt: string; big?: boolean }) {
+  const box = big ? 'w-[76px] h-[76px]' : 'w-14 h-14 sm:w-16 sm:h-16'
+  return img ? (
+    <img src={`/parts/${img}.jpg`} alt={`${alt} (example photo)`} loading="lazy" className={`${box} rounded-[12px] object-cover border shrink-0 bg-white`} style={{ borderColor: C.border }} />
+  ) : (
+    <span className={`${box} rounded-[12px] border shrink-0 flex items-center justify-center`} style={{ borderColor: C.border, background: '#F8FAFC' }}><Package size={22} color="#94A3B8" /></span>
+  )
+}
+
+function ItemRow({ it }: { it: LabItem }) {
+  return (
+    <li className="flex items-center gap-3 sm:gap-4 py-3.5 border-b last:border-b-0" style={{ borderColor: C.border }}>
+      <Thumb img={it.img} alt={it.name} />
+      <div className="flex-1 min-w-0">
+        <p className="text-[15px] font-semibold leading-snug" style={{ color: C.navy }}>{it.name}</p>
+        <p className="text-[13px] leading-snug mt-0.5 line-clamp-2" style={{ color: C.soft }}>{it.why}</p>
+        {it.price && <p className="text-[13px] font-bold mt-1" style={{ color: '#0F766E' }}>{it.price}</p>}
+      </div>
+      <BuyButton q={it.q} label="Buy" />
+    </li>
+  )
+}
+
+function ProjectCard({ p }: { p: LabProject }) {
+  const kit = p.parts.find((i) => i.paths?.length === 1 && i.paths[0] === 'kit')
+  const each = p.parts.filter((i) => i !== kit && !(i.paths?.length === 1 && i.paths[0] === 'kit'))
+  return (
+    <article id={`lab-${p.id}`} className="bg-white rounded-[22px] border overflow-hidden shadow-[0_6px_24px_rgba(14,31,61,0.08)] scroll-mt-28 grid lg:grid-cols-[400px_1fr]" style={{ borderColor: C.border }}>
+      <div className="relative" style={{ background: C.navy }}>
+       <div className="relative h-[270px] lg:h-[600px] lg:sticky lg:top-[68px] overflow-hidden">
+        <img src={`/lab/${p.id}.webp`} alt="" className="absolute inset-0 w-full h-full object-cover" />
+        <div className="absolute inset-0" style={{ background: 'linear-gradient(180deg, rgba(8,18,37,0.05) 30%, rgba(8,18,37,0.92) 100%)' }} />
+        <div className="absolute left-0 right-0 bottom-0 p-6">
+          <h3 className="display text-white text-[32px] leading-tight">{p.title}</h3>
+          <p className="text-[14.5px] text-[#D6DEEA] mt-1.5">{p.tagline}</p>
+          <div className="flex flex-wrap gap-2 mt-4">
+            {[p.level, p.time, p.cost].map((x) => (
+              <span key={x} className="text-[12px] font-semibold text-white rounded-full px-3 py-1 border border-white/25 bg-white/10">{x}</span>
+            ))}
+          </div>
+        </div>
+        <div className="absolute left-0 right-0 bottom-0 h-1" style={{ background: p.color }} />
+       </div>
+      </div>
+
+      <div className="p-6 lg:p-8">
+        {kit && (
+          <div className="rounded-[18px] p-5 flex flex-col sm:flex-row sm:items-center gap-4 mb-6" style={{ background: '#FFF7ED', border: '1px solid #FED7AA' }}>
+            <Thumb img={kit.img} alt={kit.name} big />
+            <div className="flex-1 min-w-0">
+              <p className="text-[11px] font-bold tracking-[0.12em] uppercase" style={{ color: '#C2410C' }}>Easiest way · one box</p>
+              <p className="text-[17px] font-semibold mt-1" style={{ color: C.navy }}>{kit.name}</p>
+              <p className="text-[13.5px] mt-0.5" style={{ color: C.soft }}>{kit.why}{kit.price ? ` · ${kit.price}` : ''}</p>
+            </div>
+            <BuyButton q={kit.q} label="Buy the kit" big />
+          </div>
+        )}
+
+        <p className="text-[12px] font-bold tracking-[0.12em] uppercase" style={{ color: C.soft }}>{kit ? 'Or buy each part' : 'The parts'}</p>
+        <ul className="mt-1">{each.map((it) => <ItemRow key={it.name} it={it} />)}</ul>
+
+        {p.tools.length > 0 && (
+          <details className="mt-4 group">
+            <summary className="cursor-pointer list-none flex items-center gap-2 text-[14px] font-semibold" style={{ color: C.navyLight }}>
+              <Wrench size={15} color={C.blue} /> Tools you&apos;ll need ({p.tools.length})
+              <span className="text-[12.5px] font-normal" style={{ color: C.soft }}>· tap to see</span>
+            </summary>
+            <ul className="mt-1">{p.tools.map((it) => <ItemRow key={it.name} it={it} />)}</ul>
+          </details>
+        )}
+
+        <a href={contact.dexusLab} target="_blank" rel="noopener noreferrer" className="mt-6 flex items-center gap-3 rounded-[14px] p-4 hover:brightness-110" style={{ background: C.navy }}>
+          <Smartphone size={20} color="#93C5FD" />
+          <span className="flex-1 text-[14px] text-white"><b>Step-by-step guide</b> <span className="text-[#B6C3D9]">with wiring diagrams and 3D, in the DEXUS Lab app (Lab tab)</span></span>
+          <ArrowRight size={16} color="#fff" />
+        </a>
+      </div>
+    </article>
+  )
+}
+
 export default function PartsPage() {
   return (
     <>
@@ -115,20 +237,31 @@ export default function PartsPage() {
         <div className="relative z-10 max-w-[1400px] mx-auto px-6 sm:px-10">
           <Reveal><Eyebrow num="01" label="Parts" className="mb-12" /></Reveal>
           <Reveal delay={90}>
-            <h1 className="display text-[var(--ink)] text-[clamp(2.5rem,6.5vw,5rem)] max-w-[16ch]">
-              Build it <span className="text-[var(--blue)]">for real</span>
+            <h1 className="display text-[var(--ink)] text-[clamp(2.5rem,6.5vw,5rem)] max-w-[18ch]">
+              Everything you need to <span className="text-[var(--blue)]">build it</span>
             </h1>
           </Reveal>
           <Reveal delay={170}>
-            <p className="text-[#b4bccb] text-[17px] leading-[1.85] mt-8 max-w-xl">
-              The boards, sensors, motors and tools used in the DEXUS Lab courses, grouped by course. Learn it in the app, then build it on your desk.
+            <p className="text-[#c9d1de] text-[18px] leading-[1.75] mt-8 max-w-2xl">
+              Choose what you&apos;re building. Press the orange <b className="text-white">Buy</b> button next to each part. Then build it step by step with Dexus in the DEXUS Lab app.
             </p>
           </Reveal>
           <Reveal delay={230}>
-            <div className="flex flex-wrap gap-2.5 mt-10">
-              {kits.map((k) => (
-                <a key={k.id} href={`#${k.id}`} className="text-[13px] text-[#dfe4ee] border border-[var(--hair-2)] rounded-full px-4 py-2 hover:border-[var(--blue)] transition-colors">
-                  {k.title}
+            <div className="flex flex-wrap gap-3 mt-10">
+              <a href="#projects" className="inline-flex items-center gap-2 h-13 px-7 py-3.5 rounded-full text-white text-[16px] font-bold hover:brightness-110 shadow-[0_6px_20px_rgba(249,115,22,0.4)]" style={{ background: ORANGE }}>
+                <ShoppingCart size={18} /> Shop by project <ArrowDown size={16} />
+              </a>
+              <a href="#courses" className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full text-white text-[16px] font-semibold border border-white/25 hover:border-white/60">
+                <GraduationCap size={18} /> Shop by course
+              </a>
+            </div>
+          </Reveal>
+          <Reveal delay={290}>
+            <div className="flex flex-wrap gap-2.5 mt-8">
+              {projects.map((p) => (
+                <a key={p.id} href={`#lab-${p.id}`} className="flex items-center gap-2 text-[13.5px] text-[#dfe4ee] border border-[var(--hair-2)] rounded-full pl-1.5 pr-4 py-1.5 hover:border-[var(--blue)] transition-colors">
+                  <img src={`/lab/${p.id}.webp`} alt="" className="w-7 h-7 rounded-full object-cover" />
+                  {p.title}
                 </a>
               ))}
             </div>
@@ -136,23 +269,47 @@ export default function PartsPage() {
         </div>
       </section>
 
-      <section className="py-16 lg:py-20" style={{ background: C.page }}>
+      <section className="py-14 lg:py-16" style={{ background: C.page }}>
         <div className="max-w-[1400px] mx-auto px-6 sm:px-10">
-          <div className="grid gap-4 sm:grid-cols-3 mb-10">
+          <h2 className="display text-[30px]" style={{ color: C.navy }}>How it works</h2>
+          <ol className="grid gap-4 md:grid-cols-3 mt-6">
             {[
-              [GraduationCap, 'Matched to the lessons', 'Each part shows the chapter that uses it'],
-              [Wrench, 'Picked by an engineer', 'Only what you need for the course projects'],
-              [ShieldCheck, 'Sold and shipped by Amazon', 'Fast delivery and easy returns'],
-            ].map(([Icon, t, d]: any) => (
-              <div key={t} className="flex items-center gap-4 bg-white rounded-[18px] border p-5" style={{ borderColor: C.border }}>
-                <span className="w-11 h-11 rounded-[12px] flex items-center justify-center shrink-0" style={{ background: '#EFF6FF' }}><Icon size={19} color={C.blue} /></span>
+              [Package, 'Pick your project', 'Each project below lists exactly the parts its guide uses. Nothing extra.'],
+              [MousePointerClick, 'Press "Buy"', 'Each orange button opens that part on Amazon. Check the reviews, add it to your cart.'],
+              [Smartphone, 'Build it with Dexus', 'Open the same project in the app’s Lab tab: every step, with photos, wiring diagrams and 3D.'],
+            ].map(([Icon, t, d]: any, i) => (
+              <li key={t} className="bg-white rounded-[18px] border p-6 flex gap-4" style={{ borderColor: C.border }}>
+                <span className="w-11 h-11 rounded-full flex items-center justify-center shrink-0 text-white text-[18px] font-bold" style={{ background: i === 1 ? ORANGE : C.blue }}>{i + 1}</span>
                 <div>
-                  <p className="text-[15px] font-semibold" style={{ color: C.navy }}>{t}</p>
-                  <p className="text-[13px]" style={{ color: C.soft }}>{d}</p>
+                  <p className="text-[17px] font-semibold flex items-center gap-2" style={{ color: C.navy }}><Icon size={17} color={i === 1 ? ORANGE : C.blue} /> {t}</p>
+                  <p className="text-[14px] leading-relaxed mt-1" style={{ color: C.soft }}>{d}</p>
                 </div>
-              </div>
+              </li>
+            ))}
+          </ol>
+          <div className="flex flex-wrap gap-x-8 gap-y-2 mt-6 text-[13.5px]" style={{ color: C.navyLight }}>
+            {['Picked by an engineer for each project', 'Sold and shipped by Amazon', 'Fast delivery and easy returns'].map((x) => (
+              <span key={x} className="inline-flex items-center gap-2"><Check size={15} color="#16A34A" /> {x}</span>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section id="projects" className="pb-16 lg:pb-20 scroll-mt-24" style={{ background: C.page }}>
+        <div className="max-w-[1400px] mx-auto px-6 sm:px-10">
+          <p className="text-[11px] font-bold tracking-[0.12em] uppercase" style={{ color: ORANGE }}>Shop by project</p>
+          <h2 className="display text-[clamp(2rem,4vw,2.75rem)] leading-tight mt-2" style={{ color: C.navy }}>What are you building?</h2>
+          <p className="text-[15.5px] mt-2 max-w-2xl" style={{ color: C.soft }}>The same projects as the Lab in the DEXUS Lab app. Prices are rough ranges to help you plan.</p>
+          <div className="grid gap-8 mt-8">
+            {projects.map((p) => <Reveal key={p.id}><ProjectCard p={p} /></Reveal>)}
+          </div>
+        </div>
+      </section>
+
+      <section id="courses" className="py-16 lg:py-20 scroll-mt-24 border-t" style={{ background: C.page, borderColor: C.border }}>
+        <div className="max-w-[1400px] mx-auto px-6 sm:px-10">
+          <p className="text-[11px] font-bold tracking-[0.12em] uppercase" style={{ color: C.blue }}>Shop by course</p>
+          <h2 className="display text-[clamp(2rem,4vw,2.75rem)] leading-tight mt-2 mb-8" style={{ color: C.navy }}>Kits for the courses</h2>
 
           <div className="grid gap-6 lg:grid-cols-2">
             {kits.map((k, i) => (
@@ -162,30 +319,26 @@ export default function PartsPage() {
                     <img src={`/courses/${k.cover}.jpg`} alt="" className="w-16 h-16 rounded-[14px] object-cover shrink-0" />
                     <div className="min-w-0">
                       <p className="text-[11px] font-bold tracking-[0.12em] uppercase" style={{ color: C.blue }}>{k.course}</p>
-                      <h2 className="display text-[26px] leading-tight mt-1" style={{ color: C.navy }}>{k.title}</h2>
+                      <h3 className="display text-[26px] leading-tight mt-1" style={{ color: C.navy }}>{k.title}</h3>
                     </div>
                   </div>
                   <p className="px-6 pt-5 text-[14.5px] leading-relaxed" style={{ color: C.soft }}>{k.why}</p>
-                  <ul className="px-3 py-3 flex-1">
+                  <ul className="px-6 py-2 flex-1">
                     {k.items.map(([name, q, img, ch]) => (
-                      <li key={name}>
-                        <a href={buy(q)} target="_blank" rel="noopener noreferrer sponsored" className="group flex items-center gap-4 px-3 py-3 rounded-[14px] hover:bg-[#F8FAFC] transition-colors">
-                          <img src={`/parts/${img}.jpg`} alt={`${name} (example photo)`} loading="lazy" className="w-16 h-16 rounded-[12px] object-cover border shrink-0" style={{ borderColor: C.border }} />
-                          <div className="flex-1 min-w-0">
-                            <p className="text-[15px] font-semibold leading-snug" style={{ color: C.navy }}>{name}</p>
-                            <p className="text-[12.5px] mt-1 inline-flex items-center gap-1.5" style={{ color: C.soft }}>
-                              <GraduationCap size={13} color={C.blue} /> Used in: {ch}
-                            </p>
-                          </div>
-                          <span className="shrink-0 text-[13px] font-semibold text-white rounded-full px-4 py-2 group-hover:brightness-110" style={{ background: C.blue }}>See prices</span>
-                        </a>
+                      <li key={name} className="flex items-center gap-4 py-3.5 border-b last:border-b-0" style={{ borderColor: C.border }}>
+                        <Thumb img={img} alt={name} />
+                        <div className="flex-1 min-w-0">
+                          <p className="text-[15px] font-semibold leading-snug" style={{ color: C.navy }}>{name}</p>
+                          <p className="text-[12.5px] mt-1 inline-flex items-center gap-1.5" style={{ color: C.soft }}>
+                            <GraduationCap size={13} color={C.blue} /> Used in: {ch}
+                          </p>
+                        </div>
+                        <BuyButton q={q} label="Buy" />
                       </li>
                     ))}
                   </ul>
-                  <div className="p-6 pt-2 flex flex-wrap items-center justify-between gap-4">
-                    <a href={buy(k.kitQ)} target="_blank" rel="noopener noreferrer sponsored" className="inline-flex items-center gap-2 h-11 px-5 rounded-[12px] text-white text-[14px] font-semibold hover:brightness-125" style={{ background: C.navy }}>
-                      <Wrench size={15} /> Get the whole kit
-                    </a>
+                  <div className="p-6 pt-3 flex flex-wrap items-center justify-between gap-4">
+                    <BuyButton q={k.kitQ} label="Buy the whole kit" big />
                     {k.book && (
                       <Link href="/store" className="inline-flex items-center gap-2 text-[13px] font-semibold" style={{ color: C.navyLight }}>
                         <BookOpen size={15} color={C.blue} /> Go deeper: {k.book.title} <span className="font-normal" style={{ color: C.soft }}>· {k.book.status}</span>
@@ -202,7 +355,7 @@ export default function PartsPage() {
                   <p className="text-[11px] font-bold tracking-[0.12em] uppercase text-[#93C5FD]">DEXUS Lab app</p>
                   <h2 className="display text-white text-[30px] leading-tight mt-2">Learn it first, then build it</h2>
                   <p className="text-[15px] leading-relaxed mt-3 text-[#B6C3D9]">
-                    Every part on this page is used in DEXUS Lab lessons, shown on real hardware in interactive 3D. The first two chapters of every course are free.
+                    Every part on this page is used in DEXUS Lab lessons and Lab projects, shown on real hardware in interactive 3D. The first two chapters of every course are free.
                   </p>
                 </div>
                 <div className="grid grid-cols-3 gap-3">
@@ -215,7 +368,7 @@ export default function PartsPage() {
                     Get the DEXUS Lab app <ArrowRight size={15} />
                   </a>
                   <Link href="/courses" className="inline-flex items-center h-11 px-5 rounded-[12px] text-white text-[14px] font-semibold border border-white/20 hover:border-white/50">
-                    See the 14 courses
+                    See the courses
                   </Link>
                 </div>
               </div>
