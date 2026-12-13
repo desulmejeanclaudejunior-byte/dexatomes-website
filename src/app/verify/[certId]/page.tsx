@@ -85,10 +85,13 @@ function NotFoundCard({ certId }: { certId: string }) {
             </p>
             <p className="text-sm" style={{ color: '#94a3b8' }}>
               If you believe this is an error, please contact{' '}
-              <a href="mailto:support@dexatomes.com" style={{ color: '#2563EB' }}>
-                support@dexatomes.com
+              <a href="mailto:support@dexuslab.com" style={{ color: '#2563EB' }}>
+                support@dexuslab.com
               </a>
             </p>
+            <a href="/verify" className="inline-block mt-6 rounded-xl px-6 py-3 font-bold text-white" style={{ background: '#2563EB' }}>
+              Check another ID
+            </a>
           </div>
         </div>
       </section>

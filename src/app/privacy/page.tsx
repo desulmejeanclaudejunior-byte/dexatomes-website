@@ -15,7 +15,7 @@ export default function PrivacyPage() {
             Privacy Policy
           </h1>
           <p className="text-[var(--muted)] text-[16px]">DEXUS Lab — DexAtomes LLC</p>
-          <p className="mono text-[11px] text-[var(--faint)] mt-3">Last updated: July 2025</p>
+          <p className="mono text-[11px] text-[var(--faint)] mt-3">Last updated: December 12, 2026</p>
         </div>
       </section>
 
@@ -35,85 +35,107 @@ export default function PrivacyPage() {
             <div>
               <h2 className="text-slate-900 text-xl font-bold mb-3">1. Information We Collect</h2>
               <ul className="space-y-3 text-slate-500 list-none pl-0">
-                <li><strong className="text-slate-700">Account Information:</strong> When you register, we collect your name and email address.</li>
-                <li><strong className="text-slate-700">Learning Activity:</strong> We track your course progress, completed lessons, XP points, streaks, and achievement badges so we can save your progress and personalize your experience.</li>
-                <li><strong className="text-slate-700">Device Information:</strong> We collect basic device identifiers (device type, operating system version) for performance and compatibility purposes.</li>
-                <li><strong className="text-slate-700">Language Preference:</strong> We store your selected language so the App displays in your preferred language.</li>
+                <li><strong className="text-slate-700">Account information:</strong> your email address and display name when you register.</li>
+                <li><strong className="text-slate-700">Learning activity:</strong> lessons completed, quiz results, XP, streaks and badges, so your progress is saved and synced.</li>
+                <li><strong className="text-slate-700">Device information:</strong> device type, operating system version and language preference, for compatibility and to show the App in your language.</li>
+                <li><strong className="text-slate-700">Messages you send us:</strong> what you write in the App&apos;s Contact us form, so we can answer you.</li>
+                <li><strong className="text-slate-700">Questions to Dexus:</strong> when you use the AI tutor, the question you type and the lesson topic.</li>
               </ul>
             </div>
 
             <div>
               <h2 className="text-slate-900 text-xl font-bold mb-3">2. How We Use Your Information</h2>
               <ul className="space-y-2 text-slate-500 list-disc pl-5">
-                <li>To create and manage your account</li>
-                <li>To save and sync your course progress across devices</li>
-                <li>To send optional daily reminder notifications (which you can disable at any time)</li>
-                <li>To improve app performance and fix bugs</li>
-                <li>To process subscription payments through Apple's secure payment system</li>
+                <li>To create and manage your account and save your progress across devices</li>
+                <li>To answer your questions in the AI tutor and to reply to your support messages</li>
+                <li>To issue course certificates and let others verify them</li>
+                <li>To send optional daily lesson reminders (you can turn them off at any time)</li>
+                <li>To send account emails: welcome, password reset and purchase confirmations</li>
+                <li>To keep the App working and fix problems</li>
               </ul>
+              <p className="text-slate-500 mt-3">We do not sell your data, and we do not use it for advertising.</p>
             </div>
 
             <div>
-              <h2 className="text-slate-900 text-xl font-bold mb-3">3. Data Storage & Security</h2>
+              <h2 className="text-slate-900 text-xl font-bold mb-3">3. Data Storage &amp; Security</h2>
               <p className="text-slate-500">
-                Your data is stored securely using Google Firebase (Firestore and Firebase Authentication).
-                We use industry-standard encryption in transit (HTTPS/TLS) and at rest.
-                We do not sell, rent, or share your personal information with third parties for marketing purposes.
+                Your account, progress and messages are stored in Google Firebase (Authentication, Firestore and Cloud
+                Functions) on Google Cloud, encrypted in transit (HTTPS/TLS) and at rest. Access rules on our servers
+                let each learner read only their own data, and administrative tools are limited to DexAtomes staff.
               </p>
             </div>
 
             <div>
-              <h2 className="text-slate-900 text-xl font-bold mb-3">4. Third-Party Services</h2>
-              <p className="text-slate-500 mb-3">The App uses the following third-party services, each governed by their own privacy policies:</p>
+              <h2 className="text-slate-900 text-xl font-bold mb-3">4. AI Tutor and Voice</h2>
+              <p className="text-slate-500">
+                When you ask Dexus a question, your question and the lesson topic are sent through our server to
+                OpenAI to write the answer, and text may be sent to ElevenLabs to create spoken audio. Your name and
+                email are not sent. The App asks for your permission before your first question. These providers
+                process the data only to return the answer or the audio.
+              </p>
+            </div>
+
+            <div>
+              <h2 className="text-slate-900 text-xl font-bold mb-3">5. Certificates and What Others Can See</h2>
+              <p className="text-slate-500">
+                When you complete a course, you choose the name printed on your certificate. Anyone with the
+                certificate&apos;s link, ID or QR code can verify it on dexatomes.com and see that name, the course and
+                the completion date. Nothing else about your account is public.
+              </p>
+            </div>
+
+            <div>
+              <h2 className="text-slate-900 text-xl font-bold mb-3">6. Third-Party Services</h2>
+              <p className="text-slate-500 mb-3">Each of these services has its own privacy policy:</p>
               <ul className="space-y-2 text-slate-500 list-disc pl-5">
-                <li><strong className="text-slate-700">Google Firebase</strong> — authentication and cloud database</li>
-                <li><strong className="text-slate-700">RevenueCat</strong> — subscription management and payment processing</li>
-                <li><strong className="text-slate-700">Apple App Store</strong> — in-app purchases are processed directly by Apple</li>
+                <li><strong className="text-slate-700">Google Firebase</strong> — sign-in, database, server functions and email delivery</li>
+                <li><strong className="text-slate-700">Apple App Store and Google Play</strong> — in-app purchases</li>
+                <li><strong className="text-slate-700">RevenueCat</strong> — subscription status (an anonymous purchase record linked to your account)</li>
+                <li><strong className="text-slate-700">OpenAI</strong> — answers from the AI tutor</li>
+                <li><strong className="text-slate-700">ElevenLabs</strong> — spoken audio for Dexus</li>
               </ul>
             </div>
 
             <div>
-              <h2 className="text-slate-900 text-xl font-bold mb-3">5. Subscriptions</h2>
+              <h2 className="text-slate-900 text-xl font-bold mb-3">7. Subscriptions</h2>
               <p className="text-slate-500">
-                DEXUS Lab offers an optional premium subscription. All payment transactions are processed
-                by Apple through your Apple ID. We do not store your credit card or payment details.
-                Subscriptions auto-renew unless cancelled at least 24 hours before the renewal date.
-                You can manage or cancel subscriptions in your Apple ID account settings at any time.
+                Premium is billed by Apple (App Store) or Google (Google Play). We never see or store your card
+                details. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the
+                current period, in your App Store or Google Play account settings.
               </p>
             </div>
 
             <div>
-              <h2 className="text-slate-900 text-xl font-bold mb-3">6. Children's Privacy</h2>
+              <h2 className="text-slate-900 text-xl font-bold mb-3">8. Children&apos;s Privacy</h2>
               <p className="text-slate-500">
-                DEXUS Lab is not directed at children under 13. We do not knowingly collect personal
-                information from children under 13. If you believe a child has provided us with personal
-                information, please contact us and we will delete it promptly.
+                DEXUS Lab is not directed at children under 13. We do not knowingly collect personal information from
+                children under 13. If you believe a child has provided us with personal information, contact us and we
+                will delete it promptly.
               </p>
             </div>
 
             <div>
-              <h2 className="text-slate-900 text-xl font-bold mb-3">7. Your Rights</h2>
-              <p className="text-slate-500 mb-3">You have the right to:</p>
+              <h2 className="text-slate-900 text-xl font-bold mb-3">9. Your Rights and Account Deletion</h2>
+              <p className="text-slate-500 mb-3">You can, at any time:</p>
               <ul className="space-y-2 text-slate-500 list-disc pl-5">
-                <li>Access the personal information we hold about you</li>
-                <li>Request correction of inaccurate data</li>
-                <li>Request deletion of your account and associated data</li>
-                <li>Opt out of marketing communications</li>
+                <li>Access or correct the information we hold about you</li>
+                <li>Delete your account and all associated data in the App: Settings → Delete account. This removes
+                  your profile, progress, AI tutor history, messages and certificates.</li>
+                <li>Turn off reminders and decline the AI tutor</li>
               </ul>
-              <p className="text-slate-500 mt-3">To exercise any of these rights, contact us at the email below.</p>
+              <p className="text-slate-500 mt-3">You can also ask us by email (below) and we will act on it within 30 days.</p>
             </div>
 
             <div>
-              <h2 className="text-slate-900 text-xl font-bold mb-3">8. Changes to This Policy</h2>
+              <h2 className="text-slate-900 text-xl font-bold mb-3">10. Changes to This Policy</h2>
               <p className="text-slate-500">
-                We may update this Privacy Policy from time to time. We will notify you of significant changes
-                by updating the "Last updated" date above and, where appropriate, through the App.
-                Continued use of the App after changes constitutes acceptance of the updated policy.
+                We may update this Privacy Policy from time to time. We will show the new &quot;Last updated&quot; date
+                above and, for significant changes, tell you in the App.
               </p>
             </div>
 
             <div>
-              <h2 className="text-slate-900 text-xl font-bold mb-3">9. Contact Us</h2>
+              <h2 className="text-slate-900 text-xl font-bold mb-3">11. Contact Us</h2>
               <p className="text-slate-500">
                 If you have any questions about this Privacy Policy, please contact us:
               </p>
@@ -122,8 +144,8 @@ export default function PrivacyPage() {
                 <p className="text-slate-500 mt-1">Orlando, Florida, USA</p>
                 <p className="text-slate-500">
                   Email:{' '}
-                  <a href="mailto:desulmejeanclaudejunior@gmail.com" className="text-[#1a3ab5] hover:underline">
-                    desulmejeanclaudejunior@gmail.com
+                  <a href="mailto:support@dexuslab.com" className="text-[#1a3ab5] hover:underline">
+                    support@dexuslab.com
                   </a>
                 </p>
                 <p className="text-slate-500">

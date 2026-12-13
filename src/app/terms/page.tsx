@@ -15,7 +15,7 @@ export default function TermsPage() {
             Terms of Service
           </h1>
           <p className="text-[var(--muted)] text-[16px]">DEXUS Lab — DexAtomes LLC</p>
-          <p className="mono text-[11px] text-[var(--faint)] mt-3">Last updated: July 2025</p>
+          <p className="mono text-[11px] text-[var(--faint)] mt-3">Last updated: December 12, 2026</p>
         </div>
       </section>
 
@@ -66,9 +66,9 @@ export default function TermsPage() {
               <h2 className="text-slate-900 text-xl font-bold mb-3">4. Subscriptions & Payments</h2>
               <ul className="space-y-3 text-slate-500 list-none pl-0">
                 <li><strong className="text-slate-700">Free tier:</strong> The App is free to download and includes access to selected free content.</li>
-                <li><strong className="text-slate-700">Premium subscription:</strong> Unlocks the full course library. Billed through your Apple ID at the price shown at the time of purchase.</li>
+                <li><strong className="text-slate-700">Premium subscription:</strong> Unlocks the full course library. Billed through your Apple App Store or Google Play account at the price shown before you buy.</li>
                 <li><strong className="text-slate-700">Auto-renewal:</strong> Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period.</li>
-                <li><strong className="text-slate-700">Cancellation:</strong> You can cancel at any time through your Apple ID account settings. No refunds are provided for the current billing period.</li>
+                <li><strong className="text-slate-700">Cancellation:</strong> You can cancel at any time in your App Store or Google Play account settings. Refunds are handled by Apple or Google under their own policies; we do not offer other refunds except where the law requires it.</li>
               </ul>
             </div>
 
@@ -126,8 +126,8 @@ export default function TermsPage() {
                 <p className="text-slate-500 mt-1">Orlando, Florida, USA</p>
                 <p className="text-slate-500">
                   Email:{' '}
-                  <a href="mailto:desulmejeanclaudejunior@gmail.com" className="text-[#1a3ab5] hover:underline">
-                    desulmejeanclaudejunior@gmail.com
+                  <a href="mailto:support@dexuslab.com" className="text-[#1a3ab5] hover:underline">
+                    support@dexuslab.com
                   </a>
                 </p>
                 <p className="text-slate-500">
