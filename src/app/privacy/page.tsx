@@ -15,7 +15,7 @@ export default function PrivacyPage() {
             Privacy Policy
           </h1>
           <p className="text-[var(--muted)] text-[16px]">DEXUS Lab — DexAtomes LLC</p>
-          <p className="mono text-[11px] text-[var(--faint)] mt-3">Last updated: December 12, 2026</p>
+          <p className="mono text-[11px] text-[var(--faint)] mt-3">Last updated: December 13, 2026</p>
         </div>
       </section>
 
@@ -39,7 +39,7 @@ export default function PrivacyPage() {
                 <li><strong className="text-slate-700">Learning activity:</strong> lessons completed, quiz results, XP, streaks and badges, so your progress is saved and synced.</li>
                 <li><strong className="text-slate-700">Device information:</strong> device type, operating system version and language preference, for compatibility and to show the App in your language.</li>
                 <li><strong className="text-slate-700">Messages you send us:</strong> what you write in the App&apos;s Contact us form, so we can answer you.</li>
-                <li><strong className="text-slate-700">Questions to Dexus:</strong> when you use the AI tutor, the question you type and the lesson topic.</li>
+                <li><strong className="text-slate-700">Build ideas:</strong> what you type and send to our team from the Lab&apos;s &quot;Something else&quot; screen.</li>
               </ul>
             </div>
 
@@ -47,7 +47,7 @@ export default function PrivacyPage() {
               <h2 className="text-slate-900 text-xl font-bold mb-3">2. How We Use Your Information</h2>
               <ul className="space-y-2 text-slate-500 list-disc pl-5">
                 <li>To create and manage your account and save your progress across devices</li>
-                <li>To answer your questions in the AI tutor and to reply to your support messages</li>
+                <li>To reply to your support messages and read the build ideas you send us</li>
                 <li>To issue course certificates and let others verify them</li>
                 <li>To send optional daily lesson reminders (you can turn them off at any time)</li>
                 <li>To send account emails: welcome, password reset and purchase confirmations</li>
@@ -66,12 +66,11 @@ export default function PrivacyPage() {
             </div>
 
             <div>
-              <h2 className="text-slate-900 text-xl font-bold mb-3">4. AI Tutor and Voice</h2>
+              <h2 className="text-slate-900 text-xl font-bold mb-3">4. Build Ideas and Dexus&apos;s Voice</h2>
               <p className="text-slate-500">
-                When you ask Dexus a question, your question and the lesson topic are sent through our server to
-                OpenAI to write the answer, and text may be sent to ElevenLabs to create spoken audio. Your name and
-                email are not sent. The App asks for your permission before your first question. These providers
-                process the data only to return the answer or the audio.
+                When you send an idea from the Lab&apos;s &quot;Something else&quot; screen, the text you typed is saved
+                with your account so our team can read it and turn popular ideas into new guides. Dexus&apos;s voice and
+                explanations in the App are recorded and written in advance: nothing you type is sent to an AI service.
               </p>
             </div>
 
@@ -91,8 +90,6 @@ export default function PrivacyPage() {
                 <li><strong className="text-slate-700">Google Firebase</strong> — sign-in, database, server functions and email delivery</li>
                 <li><strong className="text-slate-700">Apple App Store and Google Play</strong> — in-app purchases</li>
                 <li><strong className="text-slate-700">RevenueCat</strong> — subscription status (an anonymous purchase record linked to your account)</li>
-                <li><strong className="text-slate-700">OpenAI</strong> — answers from the AI tutor</li>
-                <li><strong className="text-slate-700">ElevenLabs</strong> — spoken audio for Dexus</li>
               </ul>
             </div>
 
@@ -120,8 +117,8 @@ export default function PrivacyPage() {
               <ul className="space-y-2 text-slate-500 list-disc pl-5">
                 <li>Access or correct the information we hold about you</li>
                 <li>Delete your account and all associated data in the App: Settings → Delete account. This removes
-                  your profile, progress, AI tutor history, messages and certificates.</li>
-                <li>Turn off reminders and decline the AI tutor</li>
+                  your profile, progress, messages and certificates.</li>
+                <li>Turn off lesson reminders</li>
               </ul>
               <p className="text-slate-500 mt-3">You can also ask us by email (below) and we will act on it within 30 days.</p>
             </div>
