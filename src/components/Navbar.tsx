@@ -154,7 +154,7 @@ export default function Navbar() {
           </Link>
 
           <div className="mt-auto pt-8 mono text-[11px] text-[var(--faint)] space-y-1.5">
-            <span className="block">support@dexuslab.com</span>
+            <span className="block">support@dexatomes.com</span>
             <span className="block">Orlando, Florida</span>
           </div>
         </div>

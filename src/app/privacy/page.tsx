@@ -144,8 +144,8 @@ export default function PrivacyPage() {
                 <p className="text-slate-500 mt-1">Orlando, Florida, USA</p>
                 <p className="text-slate-500">
                   Email:{' '}
-                  <a href="mailto:support@dexuslab.com" className="text-[#1a3ab5] hover:underline">
-                    support@dexuslab.com
+                  <a href="mailto:support@dexatomes.com" className="text-[#1a3ab5] hover:underline">
+                    support@dexatomes.com
                   </a>
                 </p>
                 <p className="text-slate-500">

@@ -65,7 +65,7 @@ export default function SubscribeHTPage() {
       if (!res.ok) throw new Error()
       setDone(true)
     } catch {
-      setError('Something went wrong. Please try again or contact support@dexuslab.com')
+      setError('Something went wrong. Please try again or contact support@dexatomes.com')
     } finally {
       setLoading(false)
     }
@@ -220,7 +220,7 @@ export default function SubscribeHTPage() {
               </p>
               <p className="text-slate-400 text-xs mt-4">
                 Pwoblèm? · Problems?{' '}
-                <a href="mailto:support@dexuslab.com" className="text-[#1a3ab5] font-semibold">support@dexuslab.com</a>
+                <a href="mailto:support@dexatomes.com" className="text-[#1a3ab5] font-semibold">support@dexatomes.com</a>
               </p>
             </div>
           ) : (
@@ -304,7 +304,7 @@ export default function SubscribeHTPage() {
         <div className="max-w-md mx-auto text-center">
           <p className="text-slate-400 text-xs leading-relaxed">
             Kòd la ap travay sèlman yon fwa epi li pa transferab. Pou sipò, kontakte{' '}
-            <a href="mailto:support@dexuslab.com" className="text-[#1a3ab5] font-semibold">support@dexuslab.com</a>
+            <a href="mailto:support@dexatomes.com" className="text-[#1a3ab5] font-semibold">support@dexatomes.com</a>
             . Peman yo final epi yo pa ranbousab. · Codes are single-use and non-transferable.
           </p>
         </div>

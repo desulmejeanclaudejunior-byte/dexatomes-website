@@ -53,7 +53,7 @@ export default function StorePage() {
       const res = await fetch('/api/checkout', { method: 'POST' })
       const data = await res.json()
       if (data.url) window.location.href = data.url
-      else alert('Payment system is being configured. Please check back soon or contact support@dexuslab.com')
+      else alert('Payment system is being configured. Please check back soon or contact support@dexatomes.com')
     } catch {
       alert('Something went wrong. Please try again.')
     } finally {

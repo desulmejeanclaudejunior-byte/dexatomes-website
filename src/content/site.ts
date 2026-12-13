@@ -9,7 +9,7 @@ import {
  */
 
 export const contact = {
-  email: 'support@dexuslab.com',
+  email: 'support@dexatomes.com',
   phone: '(863) 207-8619',
   location: 'Orlando, Florida, USA',
   dexusLab: 'https://apps.apple.com/us/app/dexus-lab/id6791500073',

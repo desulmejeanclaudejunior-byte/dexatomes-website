@@ -52,8 +52,8 @@ export default function Footer() {
               Software, robotics, and engineering education — built in Orlando, delivered worldwide.
             </p>
             <div className="space-y-2.5 mono text-[12px] text-[var(--ink-2)]">
-              <a href="mailto:support@dexuslab.com" className="block hover:text-[var(--blue)] transition-colors">
-                support@dexuslab.com
+              <a href="mailto:support@dexatomes.com" className="block hover:text-[var(--blue)] transition-colors">
+                support@dexatomes.com
               </a>
               <a href="tel:+18632078619" className="block hover:text-[var(--blue)] transition-colors">
                 (863) 207-8619
