@@ -50,7 +50,7 @@ const kits: Kit[] = [
     ],
   },
   {
-    id: 'iot', course: 'IoT Engineering', cover: 'iot-esp32', title: 'ESP32 IoT kit',
+    id: 'iot', course: 'Smart Devices & IoT', cover: 'iot-esp32', title: 'ESP32 IoT kit',
     why: 'Wi-Fi and Bluetooth boards with the sensors used in the IoT projects.', kitQ: 'esp32 starter kit sensors',
     book: { title: 'ESP32 In Action', status: 'Coming 2027' },
     items: [

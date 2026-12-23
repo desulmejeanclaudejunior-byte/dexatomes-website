@@ -113,16 +113,16 @@ export const tracks = [
   { title: 'Aerospace Engineering', count: '3D lessons · certificate', img: '/courses/aerospace.jpg', tag: 'New' },
   { title: 'Ethical Hacking', count: '3D lessons · certificate', img: '/courses/ethical-hacking.jpg', tag: 'Popular' },
   { title: 'Cybersecurity', count: '3D lessons · certificate', img: '/courses/cybersecurity.jpg', tag: null },
-  { title: 'Trading & Quantitative Finance', count: '3D lessons · certificate', img: '/courses/trading.jpg', tag: null },
+  { title: 'Trading & Market Analysis', count: '3D lessons · certificate', img: '/courses/trading.jpg', tag: null },
   { title: 'Data Science', count: '3D lessons · certificate', img: '/courses/data-science.jpg', tag: null },
   { title: 'Drone Engineering & Piloting', count: '3D lessons · certificate', img: '/courses/drones.jpg', tag: null },
   { title: 'Full-Stack Web Development', count: '3D lessons · certificate', img: '/courses/web-dev.jpg', tag: null },
-  { title: 'IT Support & Administration', count: '3D lessons · certificate', img: '/courses/it-essentials.jpg', tag: null },
+  { title: 'IT Support & Networking', count: '3D lessons · certificate', img: '/courses/it-essentials.jpg', tag: null },
   { title: 'Robotics Engineering', count: '3D lessons · certificate', img: '/courses/robotics.jpg', tag: null },
   { title: 'Mobile App Development', count: '3D lessons · certificate', img: '/courses/mobile-dev.jpg', tag: null },
   { title: 'Electronics & Circuit Design', count: '3D lessons · certificate', img: '/courses/electronics.jpg', tag: null },
   { title: 'Embedded Systems Engineering', count: '3D lessons · certificate', img: '/courses/hardware-engineering.jpg', tag: null },
-  { title: 'IoT Engineering', count: '3D lessons · certificate', img: '/courses/iot-esp32.jpg', tag: null },
+  { title: 'Smart Devices & IoT', count: '3D lessons · certificate', img: '/courses/iot-esp32.jpg', tag: null },
 ]
 
 /* Options offered by the contact form's Service select. */
