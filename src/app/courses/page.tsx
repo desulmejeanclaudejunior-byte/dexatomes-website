@@ -8,7 +8,7 @@ import Eyebrow from '@/components/Eyebrow'
 import Backdrop from '@/components/Backdrop'
 import { tracks, contact } from '@/content/site'
 
-export const metadata: Metadata = { title: 'DEXUS Lab courses', description: '14 engineering courses with interactive 3D lessons and certificates: AI, aerospace, ethical hacking, cybersecurity, drones, robotics and more.' }
+export const metadata: Metadata = { title: 'DEXUS Lab courses', description: '21 engineering and tech courses with interactive 3D lessons and certificates: AI, aerospace, cybersecurity, solar, electrical, HVAC, robotics and more.' }
 
 /* Asymmetric tile spans — the first tile in each row of three runs wide. */
 const spans = [
@@ -40,7 +40,7 @@ export default function CoursesPage() {
           </Reveal>
           <Reveal delay={170}>
             <p className="text-[var(--muted)] text-[17px] leading-[1.85] mt-8 max-w-lg mb-11">
-              14 engineering courses, 1,160 lessons with interactive 3D models, in 6 languages. Start free, then go further with Premium and earn a certificate with your name.
+              21 engineering and tech courses, 2,520 lessons with interactive 3D models, in 6 languages. Start free, then go further with Premium and earn a certificate with your name.
             </p>
           </Reveal>
           <Reveal delay={240}>
@@ -55,7 +55,7 @@ export default function CoursesPage() {
       <section className="py-20 lg:py-24 hair-t">
         <div className="max-w-[1400px] mx-auto px-6 sm:px-10">
           <Reveal>
-            <Eyebrow num="02" label="14 courses" className="mb-14" />
+            <Eyebrow num="02" label="21 courses" className="mb-14" />
           </Reveal>
 
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-6 lg:auto-rows-[240px]">

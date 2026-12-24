@@ -15,7 +15,7 @@ export default function PrivacyPage() {
             Privacy Policy
           </h1>
           <p className="text-[var(--muted)] text-[16px]">DEXUS Lab — DexAtomes LLC</p>
-          <p className="mono text-[11px] text-[var(--faint)] mt-3">Last updated: December 13, 2026</p>
+          <p className="mono text-[11px] text-[var(--faint)] mt-3">Last updated: December 23, 2026</p>
         </div>
       </section>
 
@@ -89,16 +89,18 @@ export default function PrivacyPage() {
               <ul className="space-y-2 text-slate-500 list-disc pl-5">
                 <li><strong className="text-slate-700">Google Firebase</strong> — sign-in, database, server functions and email delivery</li>
                 <li><strong className="text-slate-700">Apple App Store and Google Play</strong> — in-app purchases</li>
-                <li><strong className="text-slate-700">RevenueCat</strong> — subscription status (an anonymous purchase record linked to your account)</li>
+                <li><strong className="text-slate-700">RevenueCat</strong> — subscription and purchase status (an anonymous purchase record linked to your account)</li>
+                <li><strong className="text-slate-700">Amazon</strong> — the parts lists in the Lab link to Amazon. These are affiliate links: if you buy there, DexAtomes LLC may earn a commission at no extra cost to you. We send Amazon no information about you</li>
               </ul>
             </div>
 
             <div>
               <h2 className="text-slate-900 text-xl font-bold mb-3">7. Subscriptions</h2>
               <p className="text-slate-500">
-                Premium is billed by Apple (App Store) or Google (Google Play). We never see or store your card
-                details. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the
-                current period, in your App Store or Google Play account settings.
+                Premium (yearly, monthly or one-time Lifetime access) is billed by Apple (App Store) or Google
+                (Google Play). We never see or store your card details. Yearly and monthly subscriptions renew
+                automatically unless cancelled at least 24 hours before the end of the current period, in your App
+                Store or Google Play account settings. Lifetime access is paid once and does not renew.
               </p>
             </div>
 

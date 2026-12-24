@@ -15,7 +15,7 @@ export default function TermsPage() {
             Terms of Service
           </h1>
           <p className="text-[var(--muted)] text-[16px]">DEXUS Lab — DexAtomes LLC</p>
-          <p className="mono text-[11px] text-[var(--faint)] mt-3">Last updated: December 12, 2026</p>
+          <p className="mono text-[11px] text-[var(--faint)] mt-3">Last updated: December 23, 2026</p>
         </div>
       </section>
 
@@ -65,10 +65,12 @@ export default function TermsPage() {
             <div>
               <h2 className="text-slate-900 text-xl font-bold mb-3">4. Subscriptions & Payments</h2>
               <ul className="space-y-3 text-slate-500 list-none pl-0">
-                <li><strong className="text-slate-700">Free tier:</strong> The App is free to download and includes access to selected free content.</li>
-                <li><strong className="text-slate-700">Premium subscription:</strong> Unlocks the full course library. Billed through your Apple App Store or Google Play account at the price shown before you buy.</li>
-                <li><strong className="text-slate-700">Auto-renewal:</strong> Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period.</li>
-                <li><strong className="text-slate-700">Cancellation:</strong> You can cancel at any time in your App Store or Google Play account settings. Refunds are handled by Apple or Google under their own policies; we do not offer other refunds except where the law requires it.</li>
+                <li><strong className="text-slate-700">Free tier:</strong> The App is free to download. Chapters 1 and 2 of every course are free.</li>
+                <li><strong className="text-slate-700">DEXUS Lab Premium:</strong> Unlocks every chapter of every course. It is sold in three ways: a yearly subscription, a monthly subscription, or Lifetime access. All are billed through your Apple App Store or Google Play account at the price shown in the App before you buy. Prices can differ by country.</li>
+                <li><strong className="text-slate-700">Free trial:</strong> New subscribers to the yearly plan may be offered a 7-day free trial. If you do not cancel before the trial ends, the yearly price is charged and the subscription begins.</li>
+                <li><strong className="text-slate-700">Lifetime access:</strong> A one-time purchase, not a subscription. It does not renew. It keeps every course open on your account, including courses and updates we add later, for as long as DEXUS Lab is offered.</li>
+                <li><strong className="text-slate-700">Auto-renewal:</strong> Yearly and monthly subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period.</li>
+                <li><strong className="text-slate-700">Cancellation:</strong> You can cancel a subscription at any time in your App Store or Google Play account settings. Refunds are handled by Apple or Google under their own policies; we do not offer other refunds except where the law requires it.</li>
               </ul>
             </div>
 

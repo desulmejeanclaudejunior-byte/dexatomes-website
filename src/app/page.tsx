@@ -182,7 +182,7 @@ export default function HomePage() {
                 <span className="text-[var(--blue)]">in 3D</span>
               </h2>
               <p className="text-[var(--muted)] text-[16px] leading-[1.9] max-w-lg mb-11">
-                14 courses and 1,160 lessons where every hard idea is shown on real hardware you can turn in
+                21 courses and 2,520 lessons where every hard idea is shown on real hardware you can turn in
                 your hand. Start free, try Premium free for 7 days, and earn a certificate with your name.
               </p>
               <div className="flex flex-wrap gap-4">
@@ -190,7 +190,7 @@ export default function HomePage() {
                   Get the DEXUS Lab app <ArrowRight size={14} />
                 </a>
                 <Link href="/courses" className="btn btn-ghost">
-                  See the 14 courses
+                  See the 21 courses
                 </Link>
               </div>
             </Reveal>
