@@ -24,7 +24,6 @@ const PLANS = [
     periodCr: 'pou 6 mwa',
     periodEn: 'for 6 months',
     usd: '$50',
-    badge: 'Popilè · Popular',
     bestValue: false,
   },
   {
