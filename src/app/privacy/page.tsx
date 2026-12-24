@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 
 export const metadata: Metadata = {
   title: 'Privacy Policy — DEXUS Lab',
@@ -15,7 +16,7 @@ export default function PrivacyPage() {
             Privacy Policy
           </h1>
           <p className="text-[var(--muted)] text-[16px]">DEXUS Lab — DexAtomes LLC</p>
-          <p className="mono text-[11px] text-[var(--faint)] mt-3">Last updated: December 23, 2026</p>
+          <p className="mono text-[11px] text-[var(--faint)] mt-3">Last updated: December 24, 2026</p>
         </div>
       </section>
 
@@ -89,7 +90,7 @@ export default function PrivacyPage() {
               <ul className="space-y-2 text-slate-500 list-disc pl-5">
                 <li><strong className="text-slate-700">Google Firebase</strong> — sign-in, database, server functions and email delivery</li>
                 <li><strong className="text-slate-700">Apple App Store and Google Play</strong> — in-app purchases</li>
-                <li><strong className="text-slate-700">RevenueCat</strong> — subscription and purchase status (an anonymous purchase record linked to your account)</li>
+                <li><strong className="text-slate-700">RevenueCat</strong>{' '}— subscription and purchase status (your purchase record and your account&apos;s ID number; no name and no email address)</li>
                 <li><strong className="text-slate-700">Amazon</strong> — the parts lists in the Lab link to Amazon. These are affiliate links: if you buy there, DexAtomes LLC may earn a commission at no extra cost to you. We send Amazon no information about you</li>
               </ul>
             </div>
@@ -118,8 +119,11 @@ export default function PrivacyPage() {
               <p className="text-slate-500 mb-3">You can, at any time:</p>
               <ul className="space-y-2 text-slate-500 list-disc pl-5">
                 <li>Access or correct the information we hold about you</li>
-                <li>Delete your account and all associated data in the App: Settings → Delete account. This removes
-                  your profile, progress, messages and certificates.</li>
+                <li>Delete your account in the App: Profile → Delete Account. This removes your profile, progress,
+                  messages and certificates. The steps, what is deleted and what is kept are on the{' '}
+                  <Link href="/delete-account" className="text-[#1a3ab5] hover:underline">Delete your account</Link>{' '}
+                  page. Deleting your account does not cancel a subscription: cancel it first in your App Store or
+                  Google Play account settings.</li>
                 <li>Turn off lesson reminders</li>
               </ul>
               <p className="text-slate-500 mt-3">You can also ask us by email (below) and we will act on it within 30 days.</p>

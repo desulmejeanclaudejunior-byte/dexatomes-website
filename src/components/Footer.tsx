@@ -30,6 +30,7 @@ const columns = [
     links: [
       { label: 'Privacy Policy', href: '/privacy' },
       { label: 'Terms of Service', href: '/terms' },
+      { label: 'Delete your account', href: '/delete-account' },
     ],
   },
 ]
